@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><style>.sc-placeholder{background:color-mix(in srgb,currentColor 8%,transparent);border:1px solid color-mix(in srgb,currentColor 50%,transparent);border-radius:2px;box-sizing:border-box;overflow:hidden}@keyframes sc-shine{0%{background-position:100% 50%}100%{background-position:0% 50%}}html.sc-dc-streaming .sc-placeholder,html.sc-dc-streaming .sc-interp.sc-missing{position:relative;background:color-mix(in srgb,currentColor 5%,transparent);border-color:transparent}html.sc-dc-streaming .sc-placeholder::before,html.sc-dc-streaming .sc-interp.sc-missing::before{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(217,119,87,0) 25%,rgba(247,225,211,.95) 37%,rgba(217,119,87,0) 63%);background-size:400% 100%;animation:sc-shine 1.4s ease infinite}html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before,html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before{animation:none;background:color-mix(in srgb,currentColor 8%,transparent)}.sc-placeholder-error{padding:4px 8px;font:11px/1.4 ui-monospace,monospace;color:color-mix(in srgb,currentColor 70%,transparent);word-break:break-word}.sc-interp.sc-missing{display:inline-block;width:2em;height:1em;overflow:hidden;vertical-align:text-bottom;background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);border-radius:2px;box-sizing:border-box;color:transparent;user-select:none}.sc-interp.sc-unresolved{font-family:ui-monospace,monospace;font-size:.85em;color:color-mix(in srgb,currentColor 50%,transparent);background:color-mix(in srgb,currentColor 10%,transparent);border-radius:3px;padding:0 3px}.sc-host.sc-has-error{position:relative}.sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;border-radius:4px;white-space:pre-wrap;pointer-events:none}@media print{@page{margin: 0.5cm;}figure,table{break-inside: avoid;}#dc-root,#dc-root > .sc-host{height: auto;}*,*::before,*::after{print-color-adjust: exact;-webkit-print-color-adjust: exact;backdrop-filter: none !important;-webkit-backdrop-filter: none !important;animation-delay: -99s !important;animation-duration: .001s !important;animation-iteration-count: 1 !important;animation-fill-mode: both !important;animation-play-state: running !important;transition-duration: 0s !important;}}</style>
+<title>Tổng quan dashboard Home USV</title>
+<style>x-dc{display:none!important}</style>
+<style>
+body{margin:0}
+a{color:#0B5CAB}a:hover{color:#014486}
+.pg{font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:#181818;background:#F3F3F3;font-size:14px;line-height:1.5}
+.band{background:#032D60;color:#FFFFFF}
+.in{max-width:1280px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.card{background:#FFFFFF;border:1px solid #DDDBDA;border-radius:6px;padding:20px;min-width:0}
+.h2{margin:0 0 12px;font-size:18px;font-weight:700;text-wrap:balance}
+.muted{color:#5C5C5C}
+.tag{display:inline-block;border-radius:10px;padding:1px 9px;font-size:12px;font-weight:600;white-space:nowrap}
+.t-ok{background:#E3F3E8;color:#1E5E32}
+.t-mod{background:#FEF1D9;color:#7A4300}
+.t-new{background:#E5F1FC;color:#0B4A8A}
+.t-prop{background:#F2E9FC;color:#5A2A9B}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th{background:#FAFAF9;text-align:left;font-weight:600;color:#444444;padding:8px 10px;border-bottom:1px solid #DDDBDA;vertical-align:bottom}
+.tbl td{padding:8px 10px;border-bottom:1px solid #EEEEEE;vertical-align:top}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.role{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:#181818}
+.role:hover{border-color:#0176D3}
+.kv{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 10px;font-size:13px}
+.kv dt{color:#5C5C5C}.kv dd{margin:0}
+ul.l{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+</style><style>.pub-nav{position:fixed;top:0;left:0;right:0;z-index:9999;height:32px;display:flex;align-items:center;padding:0 16px;background:rgba(255,255,255,.96);border-bottom:1px solid #DDDBDA;box-shadow:0 1px 3px rgba(0,0,0,.06);font:600 13px/1 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}.pub-nav a{color:#0B5CAB;text-decoration:none}.pub-nav a:hover{text-decoration:underline}body{padding-top:32px!important}</style>
+</head>
+<body>
+<nav class="pub-nav" aria-label="Điều hướng"><a href="index.html">← Danh sách</a></nav>
+<div id="dc-root"><div class="sc-host" data-sc-name="Main"><div class="pg">
+  <div class="band">
+    <div class="in" style="padding-top: 36px; padding-bottom: 32px; display: flex; flex-direction: column; gap: 10px;">
+      <div style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(176, 196, 223);">Uppingham School Vietnam – Hưng Yên · Salesforce</div>
+      <h1 style="margin: 0px; font-size: 34px; font-weight: 700; text-wrap: balance;">Dashboard trang Home hằng ngày</h1>
+      <p style="margin: 0px; max-width: 780px; color: rgb(220, 230, 242);">Một ngày làm việc của bộ phận Kế toán (Accountant Officer, Chief Accountant) và Ban giám đốc (C-Suites) nhìn trên trang Home. Bố cục và chỉ số lấy từ file USV gửi “USVHY SF REPORT 261106”, số liệu là dữ liệu thật trên org QA lúc 16:00 ngày 02/12/2026. Mọi component đều là component chuẩn của Salesforce Lightning Dashboard.</p>
+    </div>
+  </div>
+
+  <div class="in" style="padding-top: 24px; padding-bottom: 48px; display: flex; flex-direction: column; gap: 20px;">
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
+      <a class="card role" href="home-accountant-officer.html">
+        <span class="tag t-new" style="align-self: flex-start;">Mở mockup →</span>
+        <strong style="font-size: 18px;">Accountant Officer</strong>
+        <span class="muted">Kế toán công nợ / thủ quỹ: mở máy là biết hôm nay cần thu, nhắc, xuất hóa đơn, xử lý ngoại lệ gì.</span>
+        <dl class="kv">
+          <dt>App / Home</dt><dd>Finance · Accountant_Officer_Home</dd>
+          <dt>Dashboard</dt><dd>USV/Home_Accountant_Officer</dd>
+          <dt>Component</dt><dd>18 / 20</dd>
+          <dt>Chạy theo</dt><dd>Người đăng nhập (Dynamic)</dd>
+        </dl>
+      </a>
+      <a class="card role" href="home-chief-accountant.html">
+        <span class="tag t-new" style="align-self: flex-start;">Mở mockup →</span>
+        <strong style="font-size: 18px;">Chief Accountant</strong>
+        <span class="muted">Kế toán trưởng: 4 chỉ tiêu Dự kiến thu – Phải thu – Đã thu – Công nợ, các tỷ lệ kiểm soát và hồ sơ chờ duyệt.</span>
+        <dl class="kv">
+          <dt>App / Home</dt><dd>Finance · Chief_Accountant_Home</dd>
+          <dt>Dashboard</dt><dd>USV/Home_Chief_Accountant</dd>
+          <dt>Component</dt><dd>18 / 20 + Items to Approve</dd>
+          <dt>Chạy theo</dt><dd>Kế toán trưởng (Specified user)</dd>
+        </dl>
+      </a>
+      <a class="card role" href="home-c-suites.html">
+        <span class="tag t-new" style="align-self: flex-start;">Mở mockup →</span>
+        <strong style="font-size: 18px;">C-Suites (BOD)</strong>
+        <span class="muted">CFO Dashboard của file USV: thu tiền, công nợ, dòng tiền, tuyển sinh và học sinh trên một trang.</span>
+        <dl class="kv">
+          <dt>App / Home</dt><dd>Executive · C_Suites_Home</dd>
+          <dt>Dashboard</dt><dd>USV/BOD_Executive (làm lại)</dd>
+          <dt>Component</dt><dd>20 / 20 + Items to Approve</dd>
+          <dt>Chạy theo</dt><dd>Người đăng nhập (Dynamic)</dd>
+        </dl>
+      </a>
+    </div>
+
+    <div class="card">
+      <h2 class="h2">Cách đọc mockup</h2>
+      <p class="muted" style="margin: 0px 0px 12px;">Mỗi component có một dòng chú thích viền gạch đứt bên dưới. Dòng này chỉ có trong mockup, không xuất hiện trên Salesforce. Nó cho biết loại component, report nguồn, mục tương ứng trong file USV và mức độ phải làm.</p>
+      <div style="overflow-x: auto;">
+        <table class="tbl">
+          <thead><tr><th>Nhãn</th><th>Nghĩa</th><th>Việc phải làm khi build</th></tr></thead>
+          <tbody>
+            <tr><td><span class="tag t-ok">Có sẵn QA</span></td><td>Report và component đã có trên dashboard QA hiện tại</td><td>Giữ nguyên, chỉ sắp xếp lại vị trí</td></tr>
+            <tr><td><span class="tag t-mod">Sửa / thêm component</span></td><td>Report đã có trên QA, cần đổi nhóm (bucket), bộ lọc hoặc thêm component mới từ report đó</td><td>Sửa report hoặc thêm component, không tạo field</td></tr>
+            <tr><td><span class="tag t-new">Report mới</span></td><td>Field đã có trên QA nhưng chưa có report</td><td>Tạo report trên report type có sẵn (Finance_Payments__c, Finance_Cases__c…)</td></tr>
+            <tr><td><span class="tag t-prop">Đề xuất thêm</span></td><td>File USV chưa yêu cầu, nhưng luồng trên QA đang sinh việc hằng ngày</td><td>Chờ BA/USV đồng ý rồi mới làm</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 16px;">
+      <div class="card">
+        <h2 class="h2">Vì sao Salesforce dựng được</h2>
+        <ul class="l">
+          <li>Chỉ dùng component chuẩn của Lightning Dashboard: Metric, Gauge, Bar, Column, Stacked Bar, Donut, Funnel, Lightning Table. Không dùng LWC tự viết.</li>
+          <li>Mỗi dashboard tối đa 20 component. Accountant Officer 18, Chief Accountant 18, C-Suites 20.</li>
+          <li>Metric chỉ hiện 1 con số. Số lượng Payment/HS nằm ở bảng hoặc biểu đồ bên cạnh, và ở dòng chú thích “QA: …”.</li>
+          <li>“Items to Approve” là component chuẩn của trang Home (đã có trên Chief_Accountant_Home), đặt cạnh dashboard, không tính vào 20 component.</li>
+          <li>Mọi report dựng trên field đang có trên QA: Payment_Due_Date__c, Remaning_Amount__c, Date_Complete__c, Payment_Type__c, Misa_Invoice_Status__c, Case.IsRefunded__c, Reconciliation_Fee__c… Không cần tạo field mới để lên bản này.</li>
+          <li>Gửi email 08:00 hằng ngày bằng Subscribe của dashboard (đúng lịch trong file USV). Dashboard động (chạy theo người đăng nhập) bị giới hạn số lượng theo edition, nên chỉ dùng cho Accountant Officer và C-Suites.</li>
+          <li>Bộ lọc dashboard: Campus, Năm học, Loại phí (tối đa 3 bộ lọc).</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2 class="h2">Đề xuất thêm từ luồng đang chạy trên QA</h2>
+        <ul class="l">
+          <li><strong>Lỗi MISA theo mã lỗi</strong>: 242 Payment Failed_Permanent, trong đó 221 lỗi NO_FEE_LINES. File USV chỉ có tỷ lệ phát hành hóa đơn.</li>
+          <li><strong>Thu tiền theo kênh</strong> có dòng “(Chưa ghi kênh)”: 229 Payment đã thu, 22,64 tỷ không có Payment Type. Đề xuất bắt buộc Payment Type khi thu.</li>
+          <li><strong>Trả góp 0%</strong> (Reconciliation_Fee__c): 36 kỳ đối soát đến tháng 12/2026 còn Pending, 2,28 tỷ.</li>
+          <li><strong>Case mới cần xử lý</strong> (Refund Fee, Withdraw, Deferring) trong 3 ngày gần nhất.</li>
+          <li><strong>Payment phát hành lại do Promotion hết hạn</strong> (USV-424): 4 Payment trong 30 ngày, 2,21 tỷ.</li>
+          <li><strong>Case thôi học / bảo lưu theo trạng thái</strong>: 62 Case, phần lớn đã duyệt; file chỉ có tỷ lệ thôi học.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="h2">Có trong file USV nhưng QA chưa đủ dữ liệu để dựng</h2>
+      <div style="overflow-x: auto;">
+        <table class="tbl">
+          <thead><tr><th>Chỉ số trong file</th><th>Mục file</th><th>Thiếu gì trên QA</th><th>Cách xử lý trong mockup</th></tr></thead>
+          <tbody>
+            <tr><td>Phải thu (hồ sơ hoàn tất)</td><td>DINH_NGHIA #6</td><td>Không có field “Enrolment Docs Completed” trên Payment</td><td>Dùng “Phải thu đã đến hạn” (#13): Payment có hạn ≤ hôm nay</td></tr>
+            <tr><td>Kế hoạch thu, chỉ tiêu học sinh</td><td>R08, R09, DASHBOARD</td><td>Chưa có Sales Plan / Budget</td><td>Chỉ vẽ thực thu theo tháng, ghi chú chờ Sales Plan</td></tr>
+            <tr><td>Doanh thu ghi nhận phân bổ</td><td>KS05, Manager #1</td><td>Số liệu nằm ở MISA</td><td>Không đưa lên</td></tr>
+            <tr><td>Giao dịch chưa xác định học sinh</td><td>R07-B, Staff #6</td><td>Tiền Shinhan không khớp VA chưa được lưu thành bản ghi</td><td>Không đưa lên; cần object log giao dịch</td></tr>
+            <tr><td>Payment gia hạn ngày đóng</td><td>R05-D</td><td>Không có field Extension Date</td><td>Không đưa lên</td></tr>
+            <tr><td>Phí chậm trả tạm tính, nợ năm trước</td><td>DASHBOARD KPI</td><td>Chưa có formula Late_Fee_Estimate__c</td><td>Không đưa lên; tạo formula được nếu USV chốt</td></tr>
+            <tr><td>Phase, mã chính sách, trần 40% theo học sinh</td><td>R06, R12, R14</td><td>Chưa có Policy master, Admission_Phase__c</td><td>Chỉ dùng tỷ lệ ưu đãi toàn trường (FIN_M09)</td></tr>
+            <tr><td>Phễu ST01–ST08 lũy kế</td><td>DASH_TS</td><td>Chưa có checkbox Reached_STxx</td><td>Funnel theo stage hiện tại của Opportunity</td></tr>
+            <tr><td>“Nhận định tự động”</td><td>DASHBOARD</td><td>Không có component chuẩn sinh câu chữ</td><td>Không đưa lên</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="h2">Dữ liệu QA cần làm sạch trước khi demo</h2>
+      <ul class="l">
+        <li>Nhiều bản ghi test ([TEST], [SOL TEST], tên có dấu *). Khi demo cho USV nên lọc bằng bộ lọc report hoặc dọn dữ liệu.</li>
+        <li>Trong mockup, tên học sinh, mã học sinh, số Case và tên nhân viên đã được ẩn danh. Số tiền, số Payment và tỷ lệ giữ đúng như trên QA.</li>
+        <li>Khối Year 1 chiếm phần lớn số tiền vì dữ liệu test tập trung ở khối này; tỷ lệ giữa các khối chưa phản ánh thực tế.</li>
+        <li>21 Payment còn nợ 3,10 tỷ không có Payment Due Date nên không rơi vào nhóm tuổi nợ nào.</li>
+        <li>2 Payment Application Fee đã Cancelled có số tiền 1.000 tỷ (dữ liệu test). Các report đều loại Cancelled nên không ảnh hưởng.</li>
+      </ul>
+    </div>
+
+  </div></div></div></div>
+
+
+
+</body></html>

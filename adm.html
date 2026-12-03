@@ -1,0 +1,1386 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><style>.sc-placeholder{background:color-mix(in srgb,currentColor 8%,transparent);border:1px solid color-mix(in srgb,currentColor 50%,transparent);border-radius:2px;box-sizing:border-box;overflow:hidden}@keyframes sc-shine{0%{background-position:100% 50%}100%{background-position:0% 50%}}html.sc-dc-streaming .sc-placeholder,html.sc-dc-streaming .sc-interp.sc-missing{position:relative;background:color-mix(in srgb,currentColor 5%,transparent);border-color:transparent}html.sc-dc-streaming .sc-placeholder::before,html.sc-dc-streaming .sc-interp.sc-missing::before{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(217,119,87,0) 25%,rgba(247,225,211,.95) 37%,rgba(217,119,87,0) 63%);background-size:400% 100%;animation:sc-shine 1.4s ease infinite}html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before,html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before{animation:none;background:color-mix(in srgb,currentColor 8%,transparent)}.sc-placeholder-error{padding:4px 8px;font:11px/1.4 ui-monospace,monospace;color:color-mix(in srgb,currentColor 70%,transparent);word-break:break-word}.sc-interp.sc-missing{display:inline-block;width:2em;height:1em;overflow:hidden;vertical-align:text-bottom;background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);border-radius:2px;box-sizing:border-box;color:transparent;user-select:none}.sc-interp.sc-unresolved{font-family:ui-monospace,monospace;font-size:.85em;color:color-mix(in srgb,currentColor 50%,transparent);background:color-mix(in srgb,currentColor 10%,transparent);border-radius:3px;padding:0 3px}.sc-host.sc-has-error{position:relative}.sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;border-radius:4px;white-space:pre-wrap;pointer-events:none}@media print{@page{margin: 0.5cm;}figure,table{break-inside: avoid;}#dc-root,#dc-root > .sc-host{height: auto;}*,*::before,*::after{print-color-adjust: exact;-webkit-print-color-adjust: exact;backdrop-filter: none !important;-webkit-backdrop-filter: none !important;animation-delay: -99s !important;animation-duration: .001s !important;animation-iteration-count: 1 !important;animation-fill-mode: both !important;animation-play-state: running !important;transition-duration: 0s !important;}}</style>
+<title>ADM – Admissions Dashboard</title>
+<style>x-dc{display:none!important}</style>
+
+<style>
+body{margin:0}
+</style><style>.pub-nav{position:fixed;top:0;left:0;right:0;z-index:9999;height:32px;display:flex;align-items:center;padding:0 16px;background:rgba(255,255,255,.96);border-bottom:1px solid #DDDBDA;box-shadow:0 1px 3px rgba(0,0,0,.06);font:600 13px/1 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}.pub-nav a{color:#0B5CAB;text-decoration:none}.pub-nav a:hover{text-decoration:underline}body{padding-top:32px!important}</style>
+</head>
+<body>
+<nav class="pub-nav" aria-label="Điều hướng"><a href="index.html">← Danh sách</a></nav>
+<div id="dc-root"><div class="sc-host" data-sc-name="Dash_ADM"><div class="sc-host" data-sc-name="ModuleDash"><div style="font-family: -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif; color: rgb(24, 24, 24); background: rgb(243, 243, 243); font-size: 13px; line-height: 1.45; box-sizing: border-box; padding: 24px max(16px, env(safe-area-inset-left, 0px)) 48px;">
+  <div style="max-width: 1400px; margin: 0px auto; display: flex; flex-direction: column; gap: 16px;">
+    <div style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; padding: 16px 20px; display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between;">
+      <div style="display: flex; gap: 12px; align-items: center; min-width: 0px;">
+        <div aria-hidden="true" style="width: 36px; height: 36px; border-radius: 4px; background: rgb(239, 110, 100); display: flex; align-items: center; justify-content: center; flex: 0 0 auto;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></div>
+        <div style="min-width: 0px;">
+          <div style="font-size: 12px; color: rgb(92, 92, 92);">Salesforce Dashboard · thư mục USV</div>
+          <div style="font-size: 20px; font-weight: 700;"><span class="sc-interp">ADM – Admissions Dashboard</span></div>
+          <div style="font-size: 12px; color: rgb(92, 92, 92);">Người xem: <span class="sc-interp">Head of Admissions, Admissions Officer</span> · Chạy theo: <span class="sc-interp">Specified user · Head of Admissions</span></div>
+        </div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+        <span style="border-radius: 12px; padding: 3px 10px; font-weight: 700; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">20</span> / 20 component</span>
+        <span style="font-size: 12px; color: rgb(92, 92, 92); max-width: 460px;">Nguồn: <span class="sc-interp">Báo cáo Admission đang chạy trên QA + chỉ số tái ghi danh (ReportList M12)</span> · Số liệu thật QA 02/12/2026</span>
+      </div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 16px; align-items: start;">
+      
+        <section id="ADM-R01" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R01</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Metric</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Total Leads</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Tổng số lead</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+              <div style="text-align: center; font-size: 40px; font-weight: 300; font-variant-numeric: tabular-nums;"><span class="sc-interp">536</span></div>
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/New_Leads_Report_gjC</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Hệ thống QA</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">536 lead</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R02" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R02</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Vertical Bar Chart (Column)</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Monthly Leads</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Lead theo tháng</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+              <div style="display: flex; align-items: flex-end; gap: 8px; height: 170px; border-bottom: 1px solid rgb(176, 173, 171); padding: 0px 4px;">
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">472</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 140px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">61</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 18px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">3</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 2px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+              </div>
+              <div style="display: flex; gap: 8px; padding: 4px 4px 0px;">
+                <span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">10/2026</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">11/2026</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">12/2026</span></span>
+              </div>
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/Monthly_Lead_2PL</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Hệ thống QA</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">536 lead</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R03" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R03</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Horizontal Bar Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Leads by Team Member</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Lead theo người phụ trách</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 1</span></span>
+                  <div><div style="height: 16px; width: 100%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">254</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 2</span></span>
+                  <div><div style="height: 16px; width: 69.7%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">177</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 3</span></span>
+                  <div><div style="height: 16px; width: 17.3%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">44</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 4</span></span>
+                  <div><div style="height: 16px; width: 9.1%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">23</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 5</span></span>
+                  <div><div style="height: 16px; width: 8.7%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">22</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 6</span></span>
+                  <div><div style="height: 16px; width: 2.8%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">7</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Khác</span></span>
+                  <div><div style="height: 16px; width: 3.5%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">9</span></span>
+                </div>
+              
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/Leads_by_team_member_mNP</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Hệ thống QA</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">536 lead</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R04" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R04</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Funnel Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Opportunities by Stage</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Hồ sơ theo bước tuyển sinh</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+              
+                <div style="display: grid; grid-template-columns: 104px minmax(0px, 1fr) 36px; gap: 8px; align-items: center; margin: 3px 0px;">
+                  <span style="font-size: 12px;"><span class="sc-interp">Qualification</span></span>
+                  <div style="display: flex; justify-content: center;"><div style="height: 18px; width: 14.6%; min-width: 3px; background: rgb(1, 118, 211); border-radius: 3px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums;"><span class="sc-interp">35</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: 104px minmax(0px, 1fr) 36px; gap: 8px; align-items: center; margin: 3px 0px;">
+                  <span style="font-size: 12px;"><span class="sc-interp">School Tour</span></span>
+                  <div style="display: flex; justify-content: center;"><div style="height: 18px; width: 7.1%; min-width: 3px; background: rgb(1, 118, 211); border-radius: 3px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums;"><span class="sc-interp">17</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: 104px minmax(0px, 1fr) 36px; gap: 8px; align-items: center; margin: 3px 0px;">
+                  <span style="font-size: 12px;"><span class="sc-interp">Assessment Test</span></span>
+                  <div style="display: flex; justify-content: center;"><div style="height: 18px; width: 29.6%; min-width: 3px; background: rgb(1, 118, 211); border-radius: 3px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums;"><span class="sc-interp">71</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: 104px minmax(0px, 1fr) 36px; gap: 8px; align-items: center; margin: 3px 0px;">
+                  <span style="font-size: 12px;"><span class="sc-interp">Waiting List</span></span>
+                  <div style="display: flex; justify-content: center;"><div style="height: 18px; width: 1.3%; min-width: 3px; background: rgb(1, 118, 211); border-radius: 3px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums;"><span class="sc-interp">3</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: 104px minmax(0px, 1fr) 36px; gap: 8px; align-items: center; margin: 3px 0px;">
+                  <span style="font-size: 12px;"><span class="sc-interp">Fees - Offer</span></span>
+                  <div style="display: flex; justify-content: center;"><div style="height: 18px; width: 24.6%; min-width: 3px; background: rgb(1, 118, 211); border-radius: 3px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums;"><span class="sc-interp">59</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: 104px minmax(0px, 1fr) 36px; gap: 8px; align-items: center; margin: 3px 0px;">
+                  <span style="font-size: 12px;"><span class="sc-interp">Document</span></span>
+                  <div style="display: flex; justify-content: center;"><div style="height: 18px; width: 3.3%; min-width: 3px; background: rgb(1, 118, 211); border-radius: 3px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums;"><span class="sc-interp">8</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: 104px minmax(0px, 1fr) 36px; gap: 8px; align-items: center; margin: 3px 0px;">
+                  <span style="font-size: 12px;"><span class="sc-interp">Payment</span></span>
+                  <div style="display: flex; justify-content: center;"><div style="height: 18px; width: 100%; min-width: 3px; background: rgb(1, 118, 211); border-radius: 3px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums;"><span class="sc-interp">240</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: 104px minmax(0px, 1fr) 36px; gap: 8px; align-items: center; margin: 3px 0px;">
+                  <span style="font-size: 12px;"><span class="sc-interp">Closed Won</span></span>
+                  <div style="display: flex; justify-content: center;"><div style="height: 18px; width: 34.6%; min-width: 3px; background: rgb(46, 132, 74); border-radius: 3px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums;"><span class="sc-interp">83</span></span>
+                </div>
+              
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/Home_Funnel_Opportunities</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Hệ thống QA</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">521 hồ sơ</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R05" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R05</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Horizontal Bar Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Opportunities by Year Group</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Hồ sơ theo khối</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Year 1</span></span>
+                  <div><div style="height: 16px; width: 100%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">321</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Year 3</span></span>
+                  <div><div style="height: 16px; width: 23.1%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">74</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Year 2</span></span>
+                  <div><div style="height: 16px; width: 22.4%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">72</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">(Chưa chọn khối)</span></span>
+                  <div><div style="height: 16px; width: 8.4%; min-width: 2px; background: rgb(168, 166, 164); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">27</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Foundation Stage 1</span></span>
+                  <div><div style="height: 16px; width: 1.9%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">6</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Year 4</span></span>
+                  <div><div style="height: 16px; width: 1.9%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">6</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Year 5</span></span>
+                  <div><div style="height: 16px; width: 1.9%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">6</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Foundation Stage 2</span></span>
+                  <div><div style="height: 16px; width: 1.6%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">5</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Year 6</span></span>
+                  <div><div style="height: 16px; width: 1.2%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">4</span></span>
+                </div>
+              
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/Opportunity_as_per_Year_Group_0u9</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Hệ thống QA</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">521 hồ sơ</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R06" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R06</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Horizontal Bar Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Opportunity Source</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Nguồn của hồ sơ</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">(Chưa có nguồn)</span></span>
+                  <div><div style="height: 16px; width: 100%; min-width: 2px; background: rgb(168, 166, 164); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">479</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Social Media</span></span>
+                  <div><div style="height: 16px; width: 4.6%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">22</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Google Search</span></span>
+                  <div><div style="height: 16px; width: 1.7%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">8</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">School Events</span></span>
+                  <div><div style="height: 16px; width: 1.3%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">6</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Online News</span></span>
+                  <div><div style="height: 16px; width: 0.6%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">3</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Word of Mouth</span></span>
+                  <div><div style="height: 16px; width: 0.4%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">2</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Partner</span></span>
+                  <div><div style="height: 16px; width: 0.2%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">1</span></span>
+                </div>
+              
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/Opportunity_Source_sOn</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Hệ thống QA</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">521 hồ sơ</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R07" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R07</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Metric</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Expected Tuition in Pipeline</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Học phí dự kiến của các hồ sơ (VND)</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+              <div style="text-align: center; font-size: 40px; font-weight: 300; font-variant-numeric: tabular-nums;"><span class="sc-interp">269,28 tỷ</span></div>
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/Expected_Revenue_by_Opportunity_ZUg</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Đề xuất thêm (liên quan tiền)</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">516 hồ sơ</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R08" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R08</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Donut Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">School Tours</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Lượt tham quan trường</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+              <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: center;">
+                <svg width="150" height="150" viewBox="0 0 120 120" role="img" aria-label="School Tours">
+                  <g transform="rotate(-90 60 60)">
+                    
+                      <circle cx="60" cy="60" r="42" fill="none" stroke="#0176D3" stroke-width="18" stroke-dasharray="260.35 263.89" stroke-dashoffset="0.00"><title>Completed: 339 (99,4%)</title></circle>
+                    
+                      <circle cx="60" cy="60" r="42" fill="none" stroke="#D46B08" stroke-width="18" stroke-dasharray="0.50 263.89" stroke-dashoffset="-262.35"><title>Scheduled: 2 (0,6%)</title></circle>
+                    
+                  </g>
+                  <text x="60" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#181818">341</text>
+                  <text x="60" y="73" text-anchor="middle" font-size="9" fill="#5C5C5C">lượt</text>
+                </svg>
+                <div style="display: flex; flex-direction: column; gap: 5px; font-size: 12px; min-width: 0px;">
+                  
+                    <div style="display: flex; gap: 6px; align-items: center;"><span style="width: 10px; height: 10px; border-radius: 2px; flex: 0 0 auto; background: rgb(1, 118, 211);"></span><span><span class="sc-interp">Completed</span>: <b><span class="sc-interp">339</span></b> (<span class="sc-interp">99,4%</span>)</span></div>
+                  
+                    <div style="display: flex; gap: 6px; align-items: center;"><span style="width: 10px; height: 10px; border-radius: 2px; flex: 0 0 auto; background: rgb(212, 107, 8);"></span><span><span class="sc-interp">Scheduled</span>: <b><span class="sc-interp">2</span></b> (<span class="sc-interp">0,6%</span>)</span></div>
+                  
+                </div>
+              </div>
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Sales_and_Marketing_Reports/School_Tour_Status_Summary</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Hệ thống QA</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">341 lượt</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R09" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R09</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Vertical Bar Chart (Column)</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Closed Won by Month</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Nhập học theo tháng</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+              <div style="display: flex; align-items: flex-end; gap: 8px; height: 170px; border-bottom: 1px solid rgb(176, 173, 171); padding: 0px 4px;">
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">13</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 31px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">58</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 140px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">5</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 12px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">7</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 17px; background: rgb(168, 166, 164); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+              </div>
+              <div style="display: flex; gap: 8px; padding: 4px 4px 0px;">
+                <span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">10/2026</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">11/2026</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">12/2026</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">(Chưa có ngày)</span></span>
+              </div>
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/Closed_Won_by_Month_eWM</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Hệ thống QA</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">83 học sinh</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R10" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R10</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Horizontal Bar Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Closed Won by Owner</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Nhập học theo người phụ trách</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 3</span></span>
+                  <div><div style="height: 16px; width: 100%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">52</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 2</span></span>
+                  <div><div style="height: 16px; width: 40.4%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">21</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 6</span></span>
+                  <div><div style="height: 16px; width: 15.4%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">8</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 5</span></span>
+                  <div><div style="height: 16px; width: 3.8%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">2</span></span>
+                </div>
+              
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/New_Opportunities_Report_X0G</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Hệ thống QA</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">83 học sinh</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R11" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R11</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Donut Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Closed Won by Payment Term</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Nhập học theo hình thức đóng phí</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+              <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: center;">
+                <svg width="150" height="150" viewBox="0 0 120 120" role="img" aria-label="Closed Won by Payment Term">
+                  <g transform="rotate(-90 60 60)">
+                    
+                      <circle cx="60" cy="60" r="42" fill="none" stroke="#0176D3" stroke-width="18" stroke-dasharray="246.00 263.89" stroke-dashoffset="0.00"><title>Annual: 78 (94,0%)</title></circle>
+                    
+                      <circle cx="60" cy="60" r="42" fill="none" stroke="#D46B08" stroke-width="18" stroke-dasharray="13.90 263.89" stroke-dashoffset="-248.00"><title>Instalment: 5 (6,0%)</title></circle>
+                    
+                  </g>
+                  <text x="60" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#181818">83</text>
+                  <text x="60" y="73" text-anchor="middle" font-size="9" fill="#5C5C5C">học sinh</text>
+                </svg>
+                <div style="display: flex; flex-direction: column; gap: 5px; font-size: 12px; min-width: 0px;">
+                  
+                    <div style="display: flex; gap: 6px; align-items: center;"><span style="width: 10px; height: 10px; border-radius: 2px; flex: 0 0 auto; background: rgb(1, 118, 211);"></span><span><span class="sc-interp">Annual</span>: <b><span class="sc-interp">78</span></b> (<span class="sc-interp">94,0%</span>)</span></div>
+                  
+                    <div style="display: flex; gap: 6px; align-items: center;"><span style="width: 10px; height: 10px; border-radius: 2px; flex: 0 0 auto; background: rgb(212, 107, 8);"></span><span><span class="sc-interp">Instalment</span>: <b><span class="sc-interp">5</span></b> (<span class="sc-interp">6,0%</span>)</span></div>
+                  
+                </div>
+              </div>
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/Closed_Won_by_Term_CEB</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Hệ thống QA</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">83 học sinh</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R12" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R12</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Stacked Vertical Bar Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Closed Won Source</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Nguồn của học sinh nhập học</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">(Chưa có nguồn)</span></span>
+                  <div><div style="height: 16px; width: 100%; min-width: 2px; background: rgb(168, 166, 164); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">79</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Social Media</span></span>
+                  <div><div style="height: 16px; width: 3.8%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">3</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">School Events</span></span>
+                  <div><div style="height: 16px; width: 1.3%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">1</span></span>
+                </div>
+              
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/New_Opportunities_Report_9W5</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Hệ thống QA</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">83 học sinh</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R13" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R13</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Metric</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Revenue by Closed Won</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Học phí của học sinh đã nhập học (VND)</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+              <div style="text-align: center; font-size: 40px; font-weight: 300; font-variant-numeric: tabular-nums;"><span class="sc-interp">56,75 tỷ</span></div>
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/Revenue_By_Closed_Won_lNx</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Đề xuất thêm (liên quan tiền)</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">83 học sinh</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R14" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R14</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Gauge</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Re-enrolment Rate</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Tỷ lệ tái ghi danh</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+              <svg viewBox="0 0 200 112" width="100%" role="img" style="max-width: 250px; display: block; margin: 0px auto;">
+                <g transform="rotate(180 100 100)">
+                  
+                    <circle cx="100" cy="100" r="80" fill="none" stroke="#BA0517" stroke-width="18" stroke-dasharray="174.43 1005.31" stroke-dashoffset="0.00"></circle>
+                  
+                    <circle cx="100" cy="100" r="80" fill="none" stroke="#F3B000" stroke-width="18" stroke-dasharray="36.20 1005.31" stroke-dashoffset="-175.93"></circle>
+                  
+                    <circle cx="100" cy="100" r="80" fill="none" stroke="#2E844A" stroke-width="18" stroke-dasharray="37.70 1005.31" stroke-dashoffset="-213.63"></circle>
+                  
+                </g>
+                <line x1="100" y1="100" x2="100" y2="34" stroke="#181818" stroke-width="3" stroke-linecap="round" transform="rotate(-67.1 100 100)"></line>
+                <circle cx="100" cy="100" r="6" fill="#181818"></circle>
+              </svg>
+              <div style="display: flex; justify-content: space-between; font-size: 11px; color: rgb(92, 92, 92); max-width: 250px; margin: 0px auto; width: 100%; box-sizing: border-box; padding: 0px 8px;"><span>0%</span><span><span class="sc-interp">100%</span></span></div>
+              <div style="text-align: center; font-size: 24px; font-weight: 600; font-variant-numeric: tabular-nums;"><span class="sc-interp">12,7%</span></div>
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_M12_Reenrollment</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">ReportList FI v1.0 – Manager #12</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">10/79 hồ sơ · 50,66 tỷ</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R15" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R15</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Vertical Bar Chart (Column)</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Closed Lost Reason</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Lý do rớt</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">SEN</span></span>
+                  <div><div style="height: 16px; width: 100%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">4</span></span>
+                </div>
+              
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/Closed_Lost_Reason_xsg</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Hệ thống QA</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">4 hồ sơ</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R16" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R16</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Vertical Bar Chart (Column)</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Opportunities Inactive &gt; 1 Week</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Hồ sơ hơn 1 tuần không có hoạt động</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 2</span></span>
+                  <div><div style="height: 16px; width: 100%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">25</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 3</span></span>
+                  <div><div style="height: 16px; width: 16%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">4</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 6</span></span>
+                  <div><div style="height: 16px; width: 8%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">2</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Tổng đài</span></span>
+                  <div><div style="height: 16px; width: 8%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">2</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 1</span></span>
+                  <div><div style="height: 16px; width: 4%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">1</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 4</span></span>
+                  <div><div style="height: 16px; width: 4%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">1</span></span>
+                </div>
+              
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/Opportunities_1_Week_Inactive_V9F</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Hệ thống QA</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">35 hồ sơ</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R17" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R17</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Horizontal Bar Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Overdue Tasks by Team Member</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Task quá hạn theo người</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 2</span></span>
+                  <div><div style="height: 16px; width: 100%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">92</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 3</span></span>
+                  <div><div style="height: 16px; width: 22.8%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">21</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 6</span></span>
+                  <div><div style="height: 16px; width: 8.7%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">8</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Tổng đài</span></span>
+                  <div><div style="height: 16px; width: 8.7%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">8</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 4</span></span>
+                  <div><div style="height: 16px; width: 6.5%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">6</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 1</span></span>
+                  <div><div style="height: 16px; width: 3.3%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">3</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Khác</span></span>
+                  <div><div style="height: 16px; width: 4.3%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">4</span></span>
+                </div>
+              
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/Overdue_Task_By_Team_Member_FSm</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Hệ thống QA</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">142 task</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R18" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R18</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Stacked Horizontal Bar Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Team Activities This Month</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Hoạt động của nhân viên trong tháng</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+              <div style="display: flex; gap: 14px; font-size: 12px; margin-bottom: 6px;">
+                <span style="display: flex; gap: 6px; align-items: center;"><span style="width: 10px; height: 10px; border-radius: 2px; background: rgb(1, 118, 211);"></span><span class="sc-interp">Task</span></span><span style="display: flex; gap: 6px; align-items: center;"><span style="width: 10px; height: 10px; border-radius: 2px; background: rgb(212, 107, 8);"></span><span class="sc-interp">Event</span></span>
+              </div>
+              
+                <div style="display: grid; grid-template-columns: 70px minmax(0px, 1fr) 34px; gap: 8px; align-items: center; margin: 7px 0px;">
+                  <span style="font-size: 12px;"><span class="sc-interp">NV 2</span></span>
+                  <div style="display: flex; height: 18px; min-width: 0px;">
+                    <div style="height: 18px; width: 68.29%; background: rgb(1, 118, 211); border-right: 2px solid rgb(255, 255, 255); box-sizing: border-box;"></div><div style="height: 18px; width: 31.71%; background: rgb(212, 107, 8); border-right: 2px solid rgb(255, 255, 255); box-sizing: border-box;"></div>
+                  </div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums;"><span class="sc-interp">123</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: 70px minmax(0px, 1fr) 34px; gap: 8px; align-items: center; margin: 7px 0px;">
+                  <span style="font-size: 12px;"><span class="sc-interp">NV 1</span></span>
+                  <div style="display: flex; height: 18px; min-width: 0px;">
+                    <div style="height: 18px; width: 2.44%; background: rgb(1, 118, 211); border-right: 2px solid rgb(255, 255, 255); box-sizing: border-box;"></div>
+                  </div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums;"><span class="sc-interp">3</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: 70px minmax(0px, 1fr) 34px; gap: 8px; align-items: center; margin: 7px 0px;">
+                  <span style="font-size: 12px;"><span class="sc-interp">NV 4</span></span>
+                  <div style="display: flex; height: 18px; min-width: 0px;">
+                    <div style="height: 18px; width: 1.63%; background: rgb(1, 118, 211); border-right: 2px solid rgb(255, 255, 255); box-sizing: border-box;"></div>
+                  </div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums;"><span class="sc-interp">2</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: 70px minmax(0px, 1fr) 34px; gap: 8px; align-items: center; margin: 7px 0px;">
+                  <span style="font-size: 12px;"><span class="sc-interp">NV 6</span></span>
+                  <div style="display: flex; height: 18px; min-width: 0px;">
+                    <div style="height: 18px; width: 0.81%; background: rgb(1, 118, 211); border-right: 2px solid rgb(255, 255, 255); box-sizing: border-box;"></div>
+                  </div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums;"><span class="sc-interp">1</span></span>
+                </div>
+              
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/Team_Member_Activities_This_Month_4rQ</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Hệ thống QA</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">129 hoạt động</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R19" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R19</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Horizontal Bar Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Overdue Event Follow-up Tasks</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Task gọi xác nhận / chăm sóc sau sự kiện bị quá hạn</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 2</span></span>
+                  <div><div style="height: 16px; width: 100%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">83</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 4</span></span>
+                  <div><div style="height: 16px; width: 7.2%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">6</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Tổng đài</span></span>
+                  <div><div style="height: 16px; width: 6%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">5</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NV 3</span></span>
+                  <div><div style="height: 16px; width: 3.6%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">3</span></span>
+                </div>
+              
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/MKT_Event_Tasks_Overdue</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Hệ thống QA</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">97 task</span></span>
+          </div>
+        </section>
+      
+        <section id="ADM-R20" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">ADM.R20</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Vertical Bar Chart (Column)</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Pipeline Value by Stage</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Giá trị học phí theo bước tuyển sinh (tỷ VND)</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+              <div style="display: flex; align-items: flex-end; gap: 8px; height: 170px; border-bottom: 1px solid rgb(176, 173, 171); padding: 0px 4px;">
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">3,63</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 3px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">8,89</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 7px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">6,84</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 5px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">40,90</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 33px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">5,47</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 4px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">174,66</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 140px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">56,75</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 45px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+              </div>
+              <div style="display: flex; gap: 8px; padding: 4px 4px 0px;">
+                <span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">Qualif.</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">Tour</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">Test</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">Offer</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">Document</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">Payment</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">Won</span></span>
+              </div>
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">USV/BOD_Value_by_Stage</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(254, 241, 217); color: rgb(122, 67, 0);"><span class="sc-interp">Sửa / thêm component</span></span>
+            <span><span class="sc-interp">Đề xuất thêm (liên quan tiền)</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">521 hồ sơ · 300,48 tỷ</span></span>
+          </div>
+        </section>
+      
+    </div>
+  </div></div></div></div></div>
+
+
+
+</body></html>

@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><style>.sc-placeholder{background:color-mix(in srgb,currentColor 8%,transparent);border:1px solid color-mix(in srgb,currentColor 50%,transparent);border-radius:2px;box-sizing:border-box;overflow:hidden}@keyframes sc-shine{0%{background-position:100% 50%}100%{background-position:0% 50%}}html.sc-dc-streaming .sc-placeholder,html.sc-dc-streaming .sc-interp.sc-missing{position:relative;background:color-mix(in srgb,currentColor 5%,transparent);border-color:transparent}html.sc-dc-streaming .sc-placeholder::before,html.sc-dc-streaming .sc-interp.sc-missing::before{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(217,119,87,0) 25%,rgba(247,225,211,.95) 37%,rgba(217,119,87,0) 63%);background-size:400% 100%;animation:sc-shine 1.4s ease infinite}html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before,html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before{animation:none;background:color-mix(in srgb,currentColor 8%,transparent)}.sc-placeholder-error{padding:4px 8px;font:11px/1.4 ui-monospace,monospace;color:color-mix(in srgb,currentColor 70%,transparent);word-break:break-word}.sc-interp.sc-missing{display:inline-block;width:2em;height:1em;overflow:hidden;vertical-align:text-bottom;background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);border-radius:2px;box-sizing:border-box;color:transparent;user-select:none}.sc-interp.sc-unresolved{font-family:ui-monospace,monospace;font-size:.85em;color:color-mix(in srgb,currentColor 50%,transparent);background:color-mix(in srgb,currentColor 10%,transparent);border-radius:3px;padding:0 3px}.sc-host.sc-has-error{position:relative}.sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;border-radius:4px;white-space:pre-wrap;pointer-events:none}@media print{@page{margin: 0.5cm;}figure,table{break-inside: avoid;}#dc-root,#dc-root > .sc-host{height: auto;}*,*::before,*::after{print-color-adjust: exact;-webkit-print-color-adjust: exact;backdrop-filter: none !important;-webkit-backdrop-filter: none !important;animation-delay: -99s !important;animation-duration: .001s !important;animation-iteration-count: 1 !important;animation-fill-mode: both !important;animation-play-state: running !important;transition-duration: 0s !important;}}</style>
+<title>Home – Accountant Officer</title>
+<style>x-dc{display:none!important}</style>
+<style>
+body{margin:0}
+a{color:#0B5CAB}a:hover{color:#014486}
+.pg{font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:#181818;background:#F3F3F3;font-size:13px;line-height:1.45}
+.gh{background:#FFFFFF;border-bottom:1px solid #DDDBDA;display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;padding:8px max(16px,env(safe-area-inset-left,0px))}
+.logo{width:28px;height:28px;border-radius:50%;background:#0176D3;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px}
+.search{flex:1 1 240px;max-width:520px;border:1px solid #C9C7C5;border-radius:4px;padding:6px 10px;color:#5C5C5C;background:#FFFFFF}
+.nav{background:#FFFFFF;border-bottom:1px solid #DDDBDA;display:flex;flex-wrap:wrap;align-items:stretch;gap:4px 18px;padding:0 max(16px,env(safe-area-inset-left,0px))}
+.app{font-size:18px;font-weight:600;padding:10px 12px 10px 0;border-right:1px solid #DDDBDA}
+.tab{padding:12px 4px 9px;color:#181818;border-bottom:3px solid transparent;text-decoration:none}
+.tab.on{border-bottom-color:#0176D3;font-weight:600}
+.wrap{max-width:1440px;margin:0 auto;box-sizing:border-box;padding:16px max(16px,env(safe-area-inset-right,0px)) 40px max(16px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start}
+.main{flex:999 1 720px;min-width:0}
+.side{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:16px}
+.dash{background:#FFFFFF;border:1px solid #DDDBDA;border-radius:4px}
+.dash-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 16px;padding:12px 16px;border-bottom:1px solid #E5E5E5}
+.ico{width:32px;height:32px;border-radius:4px;background:#EF6E64;display:flex;align-items:center;justify-content:center}
+.btn{font:inherit;border:1px solid #C9C7C5;background:#FFFFFF;color:#0B5CAB;border-radius:4px;padding:5px 12px;cursor:pointer}
+.btn:focus-visible{outline:2px solid #0176D3;outline-offset:2px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;padding:8px 16px;background:#FAFAF9;border-bottom:1px solid #E5E5E5;align-items:center}
+.flt{font:inherit;border:1px solid #C9C7C5;background:#FFFFFF;border-radius:4px;padding:4px 10px;color:#181818;cursor:pointer}
+.flt b{color:#5C5C5C;font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;padding:12px;background:#F7F7F7}
+.sec{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;padding:6px 2px 0;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#444444}
+.sec span{font-weight:400;letter-spacing:0;text-transform:none;color:#5C5C5C}
+.cmp{background:#FFFFFF;border:1px solid #DDDBDA;border-radius:4px;display:flex;flex-direction:column;min-width:0}
+.cmp-h{padding:10px 12px 2px;font-size:13px;font-weight:700;margin:0}
+.cmp-b{padding:8px 12px 10px;flex:1;min-width:0}
+.cmp-f{padding:6px 12px;border-top:1px solid #F0F0F0;font-size:12px;text-decoration:none;overflow-wrap:anywhere}
+.ann{display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center;padding:6px 10px;border-top:1px dashed #B0ADAB;background:#FBFAF9;font-size:11px;color:#444444}
+.tag{border-radius:10px;padding:1px 8px;font-weight:600;white-space:nowrap}
+.t-ok{background:#E3F3E8;color:#1E5E32}
+.t-mod{background:#FEF1D9;color:#7A4300}
+.t-new{background:#E5F1FC;color:#0B4A8A}
+.t-prop{background:#F2E9FC;color:#5A2A9B}
+.chip{border:1px solid #C9C7C5;border-radius:3px;padding:0 5px;white-space:nowrap}
+.qa{color:#5C5C5C}
+.metric{font-size:32px;font-weight:300;text-align:center;padding:16px 0 12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.s2{grid-column:span 2}.s3{grid-column:span 3}.s4{grid-column:span 4}.s6{grid-column:span 6}.s8{grid-column:span 8}.s12{grid-column:span 12}
+.stack{display:flex;flex-direction:column;gap:12px;min-width:0}
+.hb{display:grid;grid-template-columns:minmax(80px,32%) minmax(0,1fr) auto;gap:8px;align-items:center;margin:7px 0}
+.hb-l{overflow-wrap:anywhere}
+.hb-bar{height:18px;border-radius:0 4px 4px 0;min-width:2px}
+.hb-v{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:12px}
+.cols{display:flex;align-items:flex-end;gap:8px;height:170px;border-bottom:1px solid #B0ADAB;padding:0 4px}
+.col{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:3px}
+.col-bar{width:70%;max-width:46px;border-radius:4px 4px 0 0}
+.col-v{font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.col-ls{display:flex;gap:8px;padding:4px 4px 0}
+.col-l{flex:1 1 0;min-width:0;text-align:center;font-size:11px;color:#444444}
+.tblw{overflow-x:auto}
+.tbl{width:100%;border-collapse:collapse;font-size:12px}
+.tbl th{background:#FAFAF9;text-align:left;font-weight:600;color:#444444;padding:6px 8px;border-bottom:1px solid #DDDBDA;white-space:nowrap}
+.tbl td{padding:6px 8px;border-bottom:1px solid #F0F0F0}
+.tbl tr.tot td{font-weight:700;background:#FAFAF9}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.lg{display:flex;flex-direction:column;gap:6px;font-size:12px;min-width:0}
+.lgi{display:flex;gap:6px;align-items:center}
+.sw{width:10px;height:10px;border-radius:2px;flex:none}
+.pill{border-radius:10px;padding:1px 8px;font-size:11px;font-weight:600;white-space:nowrap}
+.p-red{background:#FDDDE3;color:#8E030F}
+.p-amb{background:#FEF1D9;color:#7A4300}
+@media (max-width:1100px){.s2{grid-column:span 4}.s3,.s4{grid-column:span 6}.s8{grid-column:span 12}}
+@media (max-width:640px){.grid>*{grid-column:1/-1}}
+</style><style>.pub-nav{position:fixed;top:0;left:0;right:0;z-index:9999;height:32px;display:flex;align-items:center;padding:0 16px;background:rgba(255,255,255,.96);border-bottom:1px solid #DDDBDA;box-shadow:0 1px 3px rgba(0,0,0,.06);font:600 13px/1 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}.pub-nav a{color:#0B5CAB;text-decoration:none}.pub-nav a:hover{text-decoration:underline}body{padding-top:32px!important}</style>
+</head>
+<body>
+<nav class="pub-nav" aria-label="Điều hướng"><a href="index.html">← Danh sách</a></nav>
+<div id="dc-root"><div class="sc-host" data-sc-name="Accountant_Officer"><div class="pg">
+  <div class="gh">
+    <div class="logo" aria-hidden="true">USV</div>
+    <div class="search">Search…</div>
+    <div style="margin-left: auto; color: rgb(92, 92, 92);">Đăng nhập: Kế toán viên (Accountant Officer)</div>
+  </div>
+  <nav class="nav" aria-label="App navigation">
+    <div class="app">Finance</div>
+    <a class="tab on" href="#">Home</a>
+    <a class="tab" href="#">Payments</a>
+    <a class="tab" href="#">Cases</a>
+    <a class="tab" href="#">Reports</a>
+    <a class="tab" href="#">Dashboards</a>
+  </nav>
+
+  <div class="wrap">
+    <div class="main">
+      <div class="dash">
+        <div class="dash-h">
+          <div style="display: flex; gap: 10px; align-items: center; min-width: 0px;">
+            <div class="ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></div>
+            <div style="min-width: 0px;">
+              <div style="font-size: 12px; color: rgb(92, 92, 92);">Dashboard · USV</div>
+              <div style="font-size: 18px; font-weight: 700;">Home – Accountant Officer: việc hôm nay</div>
+              <div style="font-size: 12px; color: rgb(92, 92, 92);">Cập nhật 02/12/2026 08:00 · Xem như: người đăng nhập · Gửi email 08:00 hằng ngày</div>
+            </div>
+          </div>
+          <div style="display: flex; gap: 8px;">
+            <button class="btn" type="button">Refresh</button>
+            <button class="btn" type="button">Subscribe</button>
+          </div>
+        </div>
+        <div class="filters">
+          <button class="flt" type="button"><b>Campus</b> Uppingham Hưng Yên</button>
+          <button class="flt" type="button"><b>Năm học</b> Tất cả</button>
+          <button class="flt" type="button"><b>Loại phí</b> Tất cả</button>
+        </div>
+
+        <div class="grid">
+          <div class="sec">Việc hôm nay <span>R05 mục D “Danh sách cần xử lý hôm nay” + R07 Flash</span></div>
+          
+            <section class="cmp s2">
+              <h3 class="cmp-h"><span class="sc-interp">Đến hạn hôm nay (VND)</span></h3>
+              <div class="cmp-b"><div class="metric"><span class="sc-interp">36,56 tr</span></div></div>
+              <a class="cmp-f" href="#">Xem báo cáo (<span class="sc-interp">FIN_S01_Due_Today</span>)</a>
+              <div class="ann"><span class="tag t-ok"><span class="sc-interp">Có sẵn QA</span></span><span class="chip">Metric</span><span><span class="sc-interp">R05-D · S1</span></span><span class="qa">QA: <span class="sc-interp">3 Payment</span></span></div>
+            </section>
+          
+            <section class="cmp s2">
+              <h3 class="cmp-h"><span class="sc-interp">Đến hạn 7 ngày tới (VND)</span></h3>
+              <div class="cmp-b"><div class="metric"><span class="sc-interp">1,35 tỷ</span></div></div>
+              <a class="cmp-f" href="#">Xem báo cáo (<span class="sc-interp">FIN_S02_Due_Next_7_Days</span>)</a>
+              <div class="ann"><span class="tag t-ok"><span class="sc-interp">Có sẵn QA</span></span><span class="chip">Metric</span><span><span class="sc-interp">R05-D · S2</span></span><span class="qa">QA: <span class="sc-interp">8 Payment</span></span></div>
+            </section>
+          
+            <section class="cmp s2">
+              <h3 class="cmp-h"><span class="sc-interp">Quá hạn cần xử lý (VND)</span></h3>
+              <div class="cmp-b"><div class="metric"><span class="sc-interp">13,89 tỷ</span></div></div>
+              <a class="cmp-f" href="#">Xem báo cáo (<span class="sc-interp">FIN_S03_Overdue</span>)</a>
+              <div class="ann"><span class="tag t-ok"><span class="sc-interp">Có sẵn QA</span></span><span class="chip">Metric</span><span><span class="sc-interp">R05-D · S3</span></span><span class="qa">QA: <span class="sc-interp">168 Payment · 118 HS</span></span></div>
+            </section>
+          
+            <section class="cmp s2">
+              <h3 class="cmp-h"><span class="sc-interp">Đã thu hôm nay (VND)</span></h3>
+              <div class="cmp-b"><div class="metric"><span class="sc-interp">1,47 tỷ</span></div></div>
+              <a class="cmp-f" href="#">Xem báo cáo (<span class="sc-interp">FIN_S19_Payment_Receipt_Log</span>)</a>
+              <div class="ann"><span class="tag t-mod"><span class="sc-interp">Thêm component</span></span><span class="chip">Metric</span><span><span class="sc-interp">R07 Flash</span></span><span class="qa">QA: <span class="sc-interp">8 Payment</span></span></div>
+            </section>
+          
+            <section class="cmp s2">
+              <h3 class="cmp-h"><span class="sc-interp">Thanh toán thiếu, còn phải thu (VND)</span></h3>
+              <div class="cmp-b"><div class="metric"><span class="sc-interp">600 tr</span></div></div>
+              <a class="cmp-f" href="#">Xem báo cáo (<span class="sc-interp">FIN_S21_Underpaid</span>)</a>
+              <div class="ann"><span class="tag t-ok"><span class="sc-interp">Có sẵn QA</span></span><span class="chip">Metric</span><span><span class="sc-interp">R05-D · S4</span></span><span class="qa">QA: <span class="sc-interp">8 Payment</span></span></div>
+            </section>
+          
+            <section class="cmp s2">
+              <h3 class="cmp-h"><span class="sc-interp">Thu thừa chờ cấn trừ / hoàn (VND)</span></h3>
+              <div class="cmp-b"><div class="metric"><span class="sc-interp">70 tr</span></div></div>
+              <a class="cmp-f" href="#">Xem báo cáo (<span class="sc-interp">FIN_S22_Overpayment</span>)</a>
+              <div class="ann"><span class="tag t-ok"><span class="sc-interp">Có sẵn QA</span></span><span class="chip">Metric</span><span><span class="sc-interp">DINH_NGHIA #9</span></span><span class="qa">QA: <span class="sc-interp">7 Payment</span></span></div>
+            </section>
+          
+
+          <section class="cmp s4">
+            <h3 class="cmp-h">Quá hạn theo số ngày (VND)</h3>
+            <div class="cmp-b">
+              
+                <div class="hb" title="1–30 ngày: 10,10 tỷ · 140 Payment"><span class="hb-l"><span class="sc-interp">1–30 ngày</span></span><div><div class="hb-bar" style="width: 100%; background: rgb(1, 118, 211);"></div></div><span class="hb-v"><span class="sc-interp">10,10 tỷ</span></span></div>
+              
+                <div class="hb" title="31–60 ngày: 0,78 tỷ · 14 Payment"><span class="hb-l"><span class="sc-interp">31–60 ngày</span></span><div><div class="hb-bar" style="width: 7.7%; background: rgb(1, 118, 211);"></div></div><span class="hb-v"><span class="sc-interp">0,78 tỷ</span></span></div>
+              
+                <div class="hb" title="61–90 ngày: 1,06 tỷ · 5 Payment"><span class="hb-l"><span class="sc-interp">61–90 ngày</span></span><div><div class="hb-bar" style="width: 10.5%; background: rgb(1, 118, 211);"></div></div><span class="hb-v"><span class="sc-interp">1,06 tỷ</span></span></div>
+              
+                <div class="hb" title="Trên 90 ngày: 1,96 tỷ · 9 Payment"><span class="hb-l"><span class="sc-interp">Trên 90 ngày</span></span><div><div class="hb-bar" style="width: 19.4%; background: rgb(1, 118, 211);"></div></div><span class="hb-v"><span class="sc-interp">1,96 tỷ</span></span></div>
+              
+            </div>
+            <a class="cmp-f" href="#">Xem báo cáo (FIN_S03_Overdue)</a>
+            <div class="ann"><span class="tag t-mod">Sửa report</span><span class="chip">Bar</span><span>R05-A</span><span class="qa">Đổi bucket 1–7/8–30/31–60/&gt;60 sang 1–30/31–60/61–90/&gt;90 như file</span></div>
+          </section>
+
+          <section class="cmp s4">
+            <h3 class="cmp-h">Đến hạn 7 ngày tới theo ngày (VND)</h3>
+            <div class="cmp-b">
+              <div class="cols">
+                
+                  <div class="col"><span class="col-v"><span class="sc-interp">1,34 tỷ</span></span><div class="col-bar" style="height: 140px; background: rgb(1, 118, 211);"></div></div>
+                
+                  <div class="col"><span class="col-v"><span class="sc-interp">0</span></span><div class="col-bar" style="height: 0px; background: rgb(1, 118, 211);"></div></div>
+                
+                  <div class="col"><span class="col-v"><span class="sc-interp">0</span></span><div class="col-bar" style="height: 0px; background: rgb(1, 118, 211);"></div></div>
+                
+                  <div class="col"><span class="col-v"><span class="sc-interp">0</span></span><div class="col-bar" style="height: 0px; background: rgb(1, 118, 211);"></div></div>
+                
+                  <div class="col"><span class="col-v"><span class="sc-interp">0</span></span><div class="col-bar" style="height: 0px; background: rgb(1, 118, 211);"></div></div>
+                
+                  <div class="col"><span class="col-v"><span class="sc-interp">4 tr</span></span><div class="col-bar" style="height: 2px; background: rgb(1, 118, 211);"></div></div>
+                
+                  <div class="col"><span class="col-v"><span class="sc-interp">6 tr</span></span><div class="col-bar" style="height: 2px; background: rgb(1, 118, 211);"></div></div>
+                
+              </div>
+              <div class="col-ls"><span class="col-l"><span class="sc-interp">03/12</span></span><span class="col-l"><span class="sc-interp">04/12</span></span><span class="col-l"><span class="sc-interp">05/12</span></span><span class="col-l"><span class="sc-interp">06/12</span></span><span class="col-l"><span class="sc-interp">07/12</span></span><span class="col-l"><span class="sc-interp">08/12</span></span><span class="col-l"><span class="sc-interp">09/12</span></span></div>
+            </div>
+            <a class="cmp-f" href="#">Xem báo cáo (FIN_S02_Due_Next_7_Days)</a>
+            <div class="ann"><span class="tag t-ok">Có sẵn QA</span><span class="chip">Column</span><span>R05-D · S2</span><span class="qa">QA: 8 Payment</span></div>
+          </section>
+
+          <section class="cmp s4">
+            <h3 class="cmp-h">Đã thu tháng này theo kênh (VND)</h3>
+            <div class="cmp-b">
+              
+                <div class="hb" title="VCB: 3,87 tỷ · 132 Payment"><span class="hb-l"><span class="sc-interp">VCB</span></span><div><div class="hb-bar" style="width: 100%; background: rgb(1, 118, 211);"></div></div><span class="hb-v"><span class="sc-interp">3,87 tỷ</span></span></div>
+              
+                <div class="hb" title="(Chưa ghi kênh): 3,43 tỷ · 132 Payment"><span class="hb-l"><span class="sc-interp">(Chưa ghi kênh)</span></span><div><div class="hb-bar" style="width: 88.6%; background: rgb(168, 166, 164);"></div></div><span class="hb-v"><span class="sc-interp">3,43 tỷ</span></span></div>
+              
+                <div class="hb" title="Shinhan (VietQR): 0,69 tỷ · 3 Payment"><span class="hb-l"><span class="sc-interp">Shinhan (VietQR)</span></span><div><div class="hb-bar" style="width: 17.8%; background: rgb(1, 118, 211);"></div></div><span class="hb-v"><span class="sc-interp">0,69 tỷ</span></span></div>
+              
+                <div class="hb" title="Guarantee Offset: 0,03 tỷ · 2 Payment"><span class="hb-l"><span class="sc-interp">Guarantee Offset</span></span><div><div class="hb-bar" style="width: 0.7%; background: rgb(1, 118, 211);"></div></div><span class="hb-v"><span class="sc-interp">0,03 tỷ</span></span></div>
+              
+              <div style="font-size: 11px; color: rgb(92, 92, 92); margin-top: 6px;">Thanh xám: Payment đã thu nhưng chưa ghi Payment Type.</div>
+            </div>
+            <a class="cmp-f" href="#">Xem báo cáo (FIN_S23_Collected_By_Channel)</a>
+            <div class="ann"><span class="tag t-new">Report mới</span><span class="chip">Bar</span><span>R07-A</span><span class="qa">Nhóm theo Payment_Type__c, Date_Complete__c = THIS MONTH</span></div>
+          </section>
+
+          <div class="sec">Danh sách cần gọi và đối chiếu <span>Top 10 nợ quá hạn của DASHBOARD + R01 nhật ký thu</span></div>
+          <section class="cmp s8">
+            <h3 class="cmp-h">Top 10 Payment quá hạn cần nhắc phí</h3>
+            <div class="cmp-b tblw">
+              <table class="tbl">
+                <thead><tr><th>#</th><th>Học sinh</th><th>Khoản phí</th><th>Hạn thanh toán</th><th class="num">Số ngày quá hạn</th><th class="num">Còn phải thu (VND)</th><th>Phụ trách</th></tr></thead>
+                <tbody>
+                  
+                    <tr><td><span class="sc-interp">1</span></td><td><span class="sc-interp">Học sinh A</span></td><td><span class="sc-interp">Học phí cả năm 2026-2027</span></td><td><span class="sc-interp">01/12/2026</span></td><td class="num"><span class="pill p-amb"><span class="sc-interp">1</span></span></td><td class="num"><span class="sc-interp">789.000.000</span></td><td><span class="sc-interp">NV tuyển sinh 1</span></td></tr>
+                  
+                    <tr><td><span class="sc-interp">2</span></td><td><span class="sc-interp">Học sinh B</span></td><td><span class="sc-interp">Học phí cả năm 2026-2027</span></td><td><span class="sc-interp">10/09/2026</span></td><td class="num"><span class="pill p-red"><span class="sc-interp">83</span></span></td><td class="num"><span class="sc-interp">547.040.000</span></td><td><span class="sc-interp">NV tuyển sinh 2</span></td></tr>
+                  
+                    <tr><td><span class="sc-interp">3</span></td><td><span class="sc-interp">Học sinh B</span></td><td><span class="sc-interp">Học phí cả năm 2026-2027</span></td><td><span class="sc-interp">15/07/2026</span></td><td class="num"><span class="pill p-red"><span class="sc-interp">140</span></span></td><td class="num"><span class="sc-interp">547.040.000</span></td><td><span class="sc-interp">NV tuyển sinh 2</span></td></tr>
+                  
+                    <tr><td><span class="sc-interp">4</span></td><td><span class="sc-interp">Học sinh C</span></td><td><span class="sc-interp">Học kì 1 2026-2027</span></td><td><span class="sc-interp">13/08/2026</span></td><td class="num"><span class="pill p-red"><span class="sc-interp">111</span></span></td><td class="num"><span class="sc-interp">414.225.000</span></td><td><span class="sc-interp">NV tuyển sinh 3</span></td></tr>
+                  
+                    <tr><td><span class="sc-interp">5</span></td><td><span class="sc-interp">Học sinh D</span></td><td><span class="sc-interp">Học kì 1 2026-2027</span></td><td><span class="sc-interp">15/11/2026</span></td><td class="num"><span class="pill p-amb"><span class="sc-interp">17</span></span></td><td class="num"><span class="sc-interp">394.500.000</span></td><td><span class="sc-interp">NV tuyển sinh 2</span></td></tr>
+                  
+                    <tr><td><span class="sc-interp">6</span></td><td><span class="sc-interp">Học sinh E</span></td><td><span class="sc-interp">Học kì 1 2026-2027</span></td><td><span class="sc-interp">15/11/2026</span></td><td class="num"><span class="pill p-amb"><span class="sc-interp">17</span></span></td><td class="num"><span class="sc-interp">394.500.000</span></td><td><span class="sc-interp">NV tuyển sinh 3</span></td></tr>
+                  
+                    <tr><td><span class="sc-interp">7</span></td><td><span class="sc-interp">Học sinh F</span></td><td><span class="sc-interp">Học kì 1 2026-2027</span></td><td><span class="sc-interp">15/11/2026</span></td><td class="num"><span class="pill p-amb"><span class="sc-interp">17</span></span></td><td class="num"><span class="sc-interp">394.500.000</span></td><td><span class="sc-interp">NV tuyển sinh 3</span></td></tr>
+                  
+                    <tr><td><span class="sc-interp">8</span></td><td><span class="sc-interp">Học sinh G</span></td><td><span class="sc-interp">Học kì 1 2026-2027</span></td><td><span class="sc-interp">15/11/2026</span></td><td class="num"><span class="pill p-amb"><span class="sc-interp">17</span></span></td><td class="num"><span class="sc-interp">394.500.000</span></td><td><span class="sc-interp">NV tuyển sinh 2</span></td></tr>
+                  
+                    <tr><td><span class="sc-interp">9</span></td><td><span class="sc-interp">Học sinh H</span></td><td><span class="sc-interp">Học kì 1 2026-2027</span></td><td><span class="sc-interp">15/11/2026</span></td><td class="num"><span class="pill p-amb"><span class="sc-interp">17</span></span></td><td class="num"><span class="sc-interp">394.500.000</span></td><td><span class="sc-interp">NV tuyển sinh 2</span></td></tr>
+                  
+                    <tr><td><span class="sc-interp">10</span></td><td><span class="sc-interp">Học sinh I</span></td><td><span class="sc-interp">Học kì 1 2026-2027</span></td><td><span class="sc-interp">15/11/2026</span></td><td class="num"><span class="pill p-amb"><span class="sc-interp">17</span></span></td><td class="num"><span class="sc-interp">394.500.000</span></td><td><span class="sc-interp">NV tuyển sinh 2</span></td></tr>
+                  
+                </tbody>
+              </table>
+            </div>
+            <a class="cmp-f" href="#">Xem báo cáo (FIN_S03_Overdue)</a>
+            <div class="ann"><span class="tag t-mod">Thêm component</span><span class="chip">Lightning Table · 10 dòng, sắp theo Còn phải thu giảm dần</span><span>DASHBOARD Top 10 · S3</span><span class="qa">Tên học sinh và nhân viên đã ẩn danh</span></div>
+          </section>
+
+          <section class="cmp s4">
+            <h3 class="cmp-h">Đã thu hôm nay theo loại phí</h3>
+            <div class="cmp-b tblw">
+              <table class="tbl">
+                <thead><tr><th>Loại phí</th><th class="num">Số Payment</th><th class="num">Số tiền (VND)</th></tr></thead>
+                <tbody>
+                  <tr><td>Deposit</td><td class="num">6</td><td class="num">1.016.082.500</td></tr>
+                  <tr><td>Tuition Fees</td><td class="num">1</td><td class="num">428.032.500</td></tr>
+                  <tr><td>Other Fees</td><td class="num">1</td><td class="num">28.050.000</td></tr>
+                  <tr class="tot"><td>Tổng</td><td class="num">8</td><td class="num">1.472.165.000</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <a class="cmp-f" href="#">Xem báo cáo (FIN_S19_Payment_Receipt_Log)</a>
+            <div class="ann"><span class="tag t-mod">Thêm nhóm</span><span class="chip">Lightning Table</span><span>R01 · R07-B</span><span class="qa">Group theo Record Type</span></div>
+          </section>
+
+          <div class="sec">Ngoại lệ cần xử lý <span>R10 mục A, B, C · Staff S11, S12, S14, S15</span></div>
+          <section class="cmp s4">
+            <h3 class="cmp-h">Hóa đơn MISA của Payment đã thu (số Payment)</h3>
+            <div class="cmp-b" style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+              <svg width="140" height="140" viewBox="0 0 120 120" role="img" aria-label="Donut trạng thái hóa đơn MISA, tổng 990 Payment">
+                <g transform="rotate(-90 60 60)">
+                  
+                    <circle cx="60" cy="60" r="42" fill="none" stroke="#0176D3" stroke-width="18" stroke-dasharray="118.48 263.89" stroke-dashoffset="0.00"><title>Published: 452 (45,7%)</title></circle>
+                  
+                    <circle cx="60" cy="60" r="42" fill="none" stroke="#D46B08" stroke-width="18" stroke-dasharray="62.51 263.89" stroke-dashoffset="-120.48"><title>Failed_Permanent: 242 (24,4%)</title></circle>
+                  
+                    <circle cx="60" cy="60" r="42" fill="none" stroke="#9050E9" stroke-width="18" stroke-dasharray="76.37 263.89" stroke-dashoffset="-184.99"><title>Chưa phát hành: 294 (29,7%)</title></circle>
+                  
+                    <circle cx="60" cy="60" r="42" fill="none" stroke="#2BB5AA" stroke-width="18" stroke-dasharray="0.50 263.89" stroke-dashoffset="-263.36"><title>Needs_Review: 2 (0,2%)</title></circle>
+                  
+                </g>
+                <text x="60" y="58" text-anchor="middle" font-size="16" font-weight="700" fill="#181818">990</text>
+                <text x="60" y="74" text-anchor="middle" font-size="9" fill="#5C5C5C">Payment</text>
+              </svg>
+              <div class="lg">
+                
+                  <div class="lgi"><span class="sw" style="background: rgb(1, 118, 211);"></span><span><span class="sc-interp">Published</span>: <b><span class="sc-interp">452</span></b> (<span class="sc-interp">45,7%</span>)</span></div>
+                
+                  <div class="lgi"><span class="sw" style="background: rgb(212, 107, 8);"></span><span><span class="sc-interp">Failed_Permanent</span>: <b><span class="sc-interp">242</span></b> (<span class="sc-interp">24,4%</span>)</span></div>
+                
+                  <div class="lgi"><span class="sw" style="background: rgb(144, 80, 233);"></span><span><span class="sc-interp">Chưa phát hành</span>: <b><span class="sc-interp">294</span></b> (<span class="sc-interp">29,7%</span>)</span></div>
+                
+                  <div class="lgi"><span class="sw" style="background: rgb(43, 181, 170);"></span><span><span class="sc-interp">Needs_Review</span>: <b><span class="sc-interp">2</span></b> (<span class="sc-interp">0,2%</span>)</span></div>
+                
+              </div>
+            </div>
+            <a class="cmp-f" href="#">Xem báo cáo (FIN_S14_Paid_No_Invoice)</a>
+            <div class="ann"><span class="tag t-mod">Thêm nhóm</span><span class="chip">Donut</span><span>R10-A · S14</span><span class="qa">Group theo Misa_Invoice_Status__c</span></div>
+          </section>
+
+          <section class="cmp s4">
+            <h3 class="cmp-h">Lỗi MISA theo mã lỗi (số Payment)</h3>
+            <div class="cmp-b">
+              
+                <div class="hb" title="NO_FEE_LINES: 221 Payment"><span class="hb-l"><span class="sc-interp">NO_FEE_LINES</span></span><div><div class="hb-bar" style="width: 100%; background: rgb(212, 107, 8);"></div></div><span class="hb-v"><span class="sc-interp">221</span></span></div>
+              
+                <div class="hb" title="InvalidInvoiceDate: 19 Payment"><span class="hb-l"><span class="sc-interp">InvalidInvoiceDate</span></span><div><div class="hb-bar" style="width: 8.6%; background: rgb(212, 107, 8);"></div></div><span class="hb-v"><span class="sc-interp">19</span></span></div>
+              
+                <div class="hb" title="UNKNOWN_MISA_CODE: 5 Payment"><span class="hb-l"><span class="sc-interp">UNKNOWN_MISA_CODE</span></span><div><div class="hb-bar" style="width: 2.3%; background: rgb(212, 107, 8);"></div></div><span class="hb-v"><span class="sc-interp">5</span></span></div>
+              
+                <div class="hb" title="InvoiceDuplicated: 2 Payment"><span class="hb-l"><span class="sc-interp">InvoiceDuplicated</span></span><div><div class="hb-bar" style="width: 0.9%; background: rgb(212, 107, 8);"></div></div><span class="hb-v"><span class="sc-interp">2</span></span></div>
+              
+              <div style="font-size: 11px; color: rgb(92, 92, 92); margin-top: 6px;">NO_FEE_LINES: Payment không có dòng phí để lập hóa đơn.</div>
+            </div>
+            <a class="cmp-f" href="#">Xem báo cáo (FIN_S18_Misa_Invoice_Errors)</a>
+            <div class="ann"><span class="tag t-prop">Đề xuất thêm</span><span class="chip">Bar</span><span>S15 (file chỉ có tỷ lệ)</span><span class="qa">Group theo Misa_Last_Error_Code__c</span></div>
+          </section>
+
+          <div class="stack s4">
+            
+              <section class="cmp">
+                <h3 class="cmp-h"><span class="sc-interp">Hoàn phí đã duyệt, chưa chi (VND)</span></h3>
+                <div class="cmp-b"><div class="metric" style="font-size: 26px; padding: 6px 0px;"><span class="sc-interp">619,92 tr</span></div></div>
+                <a class="cmp-f" href="#">Xem báo cáo (<span class="sc-interp">FIN_S11_Refund_Approved_Unpaid</span>)</a>
+                <div class="ann"><span class="tag t-ok"><span class="sc-interp">Có sẵn QA</span></span><span class="chip">Metric</span><span><span class="sc-interp">R10-B · S11</span></span><span class="qa">QA: <span class="sc-interp">6 Case</span></span></div>
+              </section>
+            
+              <section class="cmp">
+                <h3 class="cmp-h"><span class="sc-interp">Deposit / tiền đảm bảo chưa cấn trừ (VND)</span></h3>
+                <div class="cmp-b"><div class="metric" style="font-size: 26px; padding: 6px 0px;"><span class="sc-interp">1,74 tỷ</span></div></div>
+                <a class="cmp-f" href="#">Xem báo cáo (<span class="sc-interp">FIN_S12_Deposit_Unapplied</span>)</a>
+                <div class="ann"><span class="tag t-ok"><span class="sc-interp">Có sẵn QA</span></span><span class="chip">Metric</span><span><span class="sc-interp">R10-C · S12</span></span><span class="qa">QA: <span class="sc-interp">45 Payment</span></span></div>
+              </section>
+            
+              <section class="cmp">
+                <h3 class="cmp-h"><span class="sc-interp">Payment phát hành lại do Promotion hết hạn, 30 ngày (VND)</span></h3>
+                <div class="cmp-b"><div class="metric" style="font-size: 26px; padding: 6px 0px;"><span class="sc-interp">2,21 tỷ</span></div></div>
+                <a class="cmp-f" href="#">Xem báo cáo (<span class="sc-interp">FIN_S26_Reissued_Payments</span>)</a>
+                <div class="ann"><span class="tag t-prop"><span class="sc-interp">Đề xuất thêm</span></span><span class="chip">Metric</span><span><span class="sc-interp">USV-424</span></span><span class="qa">QA: <span class="sc-interp">4 Payment</span></span></div>
+              </section>
+            
+          </div>
+
+          <div class="sec">Luồng QA đang sinh việc hằng ngày <span>chưa có trong file USV</span></div>
+          <section class="cmp s6">
+            <h3 class="cmp-h">Trả góp 0%: kỳ đối soát còn Pending đến tháng này (VND)</h3>
+            <div class="cmp-b">
+              <div class="cols">
+                
+                  <div class="col" title="07/2026: 205 tr · 3 kỳ"><span class="col-v"><span class="sc-interp">205 tr</span></span><div class="col-bar" style="height: 65px; background: rgb(144, 80, 233);"></div></div>
+                
+                  <div class="col" title="08/2026: 365 tr · 6 kỳ"><span class="col-v"><span class="sc-interp">365 tr</span></span><div class="col-bar" style="height: 116px; background: rgb(144, 80, 233);"></div></div>
+                
+                  <div class="col" title="09/2026: 441 tr · 7 kỳ"><span class="col-v"><span class="sc-interp">441 tr</span></span><div class="col-bar" style="height: 140px; background: rgb(144, 80, 233);"></div></div>
+                
+                  <div class="col" title="10/2026: 384 tr · 6 kỳ"><span class="col-v"><span class="sc-interp">384 tr</span></span><div class="col-bar" style="height: 122px; background: rgb(144, 80, 233);"></div></div>
+                
+                  <div class="col" title="11/2026: 441 tr · 7 kỳ"><span class="col-v"><span class="sc-interp">441 tr</span></span><div class="col-bar" style="height: 140px; background: rgb(144, 80, 233);"></div></div>
+                
+                  <div class="col" title="12/2026: 441 tr · 7 kỳ"><span class="col-v"><span class="sc-interp">441 tr</span></span><div class="col-bar" style="height: 140px; background: rgb(144, 80, 233);"></div></div>
+                
+              </div>
+              <div class="col-ls"><span class="col-l"><span class="sc-interp">07/2026</span></span><span class="col-l"><span class="sc-interp">08/2026</span></span><span class="col-l"><span class="sc-interp">09/2026</span></span><span class="col-l"><span class="sc-interp">10/2026</span></span><span class="col-l"><span class="sc-interp">11/2026</span></span><span class="col-l"><span class="sc-interp">12/2026</span></span></div>
+            </div>
+            <a class="cmp-f" href="#">Xem báo cáo (FIN_S24_Installment_Reconcile_Pending)</a>
+            <div class="ann"><span class="tag t-prop">Đề xuất thêm</span><span class="chip">Column</span><span>USV-388 trả góp 0%</span><span class="qa">QA: 36 kỳ · 2,28 tỷ · Reconciliation_Fee__c Status = Pending</span></div>
+          </section>
+
+          <section class="cmp s6">
+            <h3 class="cmp-h">Case mới 3 ngày gần nhất cần kế toán xử lý</h3>
+            <div class="cmp-b tblw">
+              <table class="tbl">
+                <thead><tr><th>Loại Case</th><th>Trạng thái</th><th>Học sinh</th><th class="num">Số tiền hoàn (VND)</th></tr></thead>
+                <tbody>
+                  
+                    <tr><td><span class="sc-interp">Refund Fee</span></td><td><span class="sc-interp">Pending</span></td><td><span class="sc-interp">Học sinh K</span></td><td class="num"><span class="sc-interp">710.100.000</span></td></tr>
+                  
+                    <tr><td><span class="sc-interp">Deferring</span></td><td><span class="sc-interp">Pending</span></td><td><span class="sc-interp">Học sinh L</span></td><td class="num"><span class="sc-interp">–</span></td></tr>
+                  
+                    <tr><td><span class="sc-interp">Withdraw</span></td><td><span class="sc-interp">Pending</span></td><td><span class="sc-interp">Học sinh M</span></td><td class="num"><span class="sc-interp">–</span></td></tr>
+                  
+                    <tr><td><span class="sc-interp">Withdraw - Refund</span></td><td><span class="sc-interp">Pending</span></td><td><span class="sc-interp">Học sinh N</span></td><td class="num"><span class="sc-interp">–</span></td></tr>
+                  
+                    <tr><td><span class="sc-interp">Refund Fee</span></td><td><span class="sc-interp">New</span></td><td><span class="sc-interp">Học sinh O</span></td><td class="num"><span class="sc-interp">13.500.000</span></td></tr>
+                  
+                    <tr><td><span class="sc-interp">Refund Fee</span></td><td><span class="sc-interp">New</span></td><td><span class="sc-interp">Học sinh M</span></td><td class="num"><span class="sc-interp">157.957.800</span></td></tr>
+                  
+                    <tr><td><span class="sc-interp">Refund Fee</span></td><td><span class="sc-interp">New</span></td><td><span class="sc-interp">Học sinh P</span></td><td class="num"><span class="sc-interp">152.316.450</span></td></tr>
+                  
+                </tbody>
+              </table>
+            </div>
+            <a class="cmp-f" href="#">Xem báo cáo (FIN_S25_New_Cases_3_Days)</a>
+            <div class="ann"><span class="tag t-prop">Đề xuất thêm</span><span class="chip">Lightning Table</span><span>HV02 (bản hằng ngày)</span><span class="qa">Case.CreatedDate = LAST_N_DAYS:3</span></div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div></div></div></div>
+
+
+
+</body></html>

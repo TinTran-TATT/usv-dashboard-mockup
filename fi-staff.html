@@ -1,0 +1,1241 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><style>.sc-placeholder{background:color-mix(in srgb,currentColor 8%,transparent);border:1px solid color-mix(in srgb,currentColor 50%,transparent);border-radius:2px;box-sizing:border-box;overflow:hidden}@keyframes sc-shine{0%{background-position:100% 50%}100%{background-position:0% 50%}}html.sc-dc-streaming .sc-placeholder,html.sc-dc-streaming .sc-interp.sc-missing{position:relative;background:color-mix(in srgb,currentColor 5%,transparent);border-color:transparent}html.sc-dc-streaming .sc-placeholder::before,html.sc-dc-streaming .sc-interp.sc-missing::before{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(217,119,87,0) 25%,rgba(247,225,211,.95) 37%,rgba(217,119,87,0) 63%);background-size:400% 100%;animation:sc-shine 1.4s ease infinite}html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before,html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before{animation:none;background:color-mix(in srgb,currentColor 8%,transparent)}.sc-placeholder-error{padding:4px 8px;font:11px/1.4 ui-monospace,monospace;color:color-mix(in srgb,currentColor 70%,transparent);word-break:break-word}.sc-interp.sc-missing{display:inline-block;width:2em;height:1em;overflow:hidden;vertical-align:text-bottom;background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);border-radius:2px;box-sizing:border-box;color:transparent;user-select:none}.sc-interp.sc-unresolved{font-family:ui-monospace,monospace;font-size:.85em;color:color-mix(in srgb,currentColor 50%,transparent);background:color-mix(in srgb,currentColor 10%,transparent);border-radius:3px;padding:0 3px}.sc-host.sc-has-error{position:relative}.sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;border-radius:4px;white-space:pre-wrap;pointer-events:none}@media print{@page{margin: 0.5cm;}figure,table{break-inside: avoid;}#dc-root,#dc-root > .sc-host{height: auto;}*,*::before,*::after{print-color-adjust: exact;-webkit-print-color-adjust: exact;backdrop-filter: none !important;-webkit-backdrop-filter: none !important;animation-delay: -99s !important;animation-duration: .001s !important;animation-iteration-count: 1 !important;animation-fill-mode: both !important;animation-play-state: running !important;transition-duration: 0s !important;}}</style>
+<title>FI – Finance Staff Dashboard</title>
+<style>x-dc{display:none!important}</style>
+
+<style>
+body{margin:0}
+</style><style>.pub-nav{position:fixed;top:0;left:0;right:0;z-index:9999;height:32px;display:flex;align-items:center;padding:0 16px;background:rgba(255,255,255,.96);border-bottom:1px solid #DDDBDA;box-shadow:0 1px 3px rgba(0,0,0,.06);font:600 13px/1 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}.pub-nav a{color:#0B5CAB;text-decoration:none}.pub-nav a:hover{text-decoration:underline}body{padding-top:32px!important}</style>
+</head>
+<body>
+<nav class="pub-nav" aria-label="Điều hướng"><a href="index.html">← Danh sách</a></nav>
+<div id="dc-root"><div class="sc-host" data-sc-name="Dash_FI_Staff"><div class="sc-host" data-sc-name="ModuleDash"><div style="font-family: -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif; color: rgb(24, 24, 24); background: rgb(243, 243, 243); font-size: 13px; line-height: 1.45; box-sizing: border-box; padding: 24px max(16px, env(safe-area-inset-left, 0px)) 48px;">
+  <div style="max-width: 1400px; margin: 0px auto; display: flex; flex-direction: column; gap: 16px;">
+    <div style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; padding: 16px 20px; display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between;">
+      <div style="display: flex; gap: 12px; align-items: center; min-width: 0px;">
+        <div aria-hidden="true" style="width: 36px; height: 36px; border-radius: 4px; background: rgb(239, 110, 100); display: flex; align-items: center; justify-content: center; flex: 0 0 auto;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></div>
+        <div style="min-width: 0px;">
+          <div style="font-size: 12px; color: rgb(92, 92, 92);">Salesforce Dashboard · thư mục USV</div>
+          <div style="font-size: 20px; font-weight: 700;"><span class="sc-interp">FI – Finance Staff Dashboard</span></div>
+          <div style="font-size: 12px; color: rgb(92, 92, 92);">Người xem: <span class="sc-interp">Accountant Officer</span> · Chạy theo: <span class="sc-interp">Specified user · Accountant Officer</span></div>
+        </div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+        <span style="border-radius: 12px; padding: 3px 10px; font-weight: 700; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">20</span> / 20 component</span>
+        <span style="font-size: 12px; color: rgb(92, 92, 92); max-width: 460px;">Nguồn: <span class="sc-interp">ReportList FI v1.0 – B. Staff Dashboard (S1–S15) + 5 báo cáo tiền đề xuất thêm</span> · Số liệu thật QA 02/12/2026</span>
+      </div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 16px; align-items: start;">
+      
+        <section id="FI-R18" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R18</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Lightning Table</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Payments Due Today</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Payment đến hạn hôm nay</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+              <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; font-size: 12px;">
+                  <thead><tr><th style="background: rgb(250, 250, 249); text-align: left; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Phụ trách</span></th><th style="background: rgb(250, 250, 249); text-align: right; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Số HS</span></th><th style="background: rgb(250, 250, 249); text-align: right; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Payment</span></th><th style="background: rgb(250, 250, 249); text-align: right; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Còn phải thu</span></th></tr></thead>
+                  <tbody>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">NV 2</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">2</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">3</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">36.557.359</span></td></tr>
+                    
+                  </tbody>
+                </table>
+              </div>
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S01_Due_Today</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">ReportList FI v1.0 – Staff #1</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">2 HS · 3 Payment</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R19" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R19</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Vertical Bar Chart (Column)</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Payments Due in Next 7 Days</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Payment đến hạn trong 7 ngày (VND)</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+              <div style="display: flex; align-items: flex-end; gap: 8px; height: 170px; border-bottom: 1px solid rgb(176, 173, 171); padding: 0px 4px;">
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">36,6 tr</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 4px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">1,34 tỷ</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 140px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">4 tr</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 2px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">6 tr</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 2px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+              </div>
+              <div style="display: flex; gap: 8px; padding: 4px 4px 0px;">
+                <span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">02/12</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">03/12</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">08/12</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">09/12</span></span>
+              </div>
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S02_Due_Next_7_Days</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">ReportList FI v1.0 – Staff #2</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">10 HS · 11 Payment · 1,39 tỷ</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R20" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R20</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Lightning Table</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Overdue Payments to Process</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Payment quá hạn cần xử lý</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+              <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; font-size: 12px;">
+                  <thead><tr><th style="background: rgb(250, 250, 249); text-align: left; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Học sinh</span></th><th style="background: rgb(250, 250, 249); text-align: left; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Khoản phí</span></th><th style="background: rgb(250, 250, 249); text-align: right; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Quá hạn</span></th><th style="background: rgb(250, 250, 249); text-align: right; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Còn phải thu</span></th></tr></thead>
+                  <tbody>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Học sinh B</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Học phí cả năm</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">140 ngày</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">547.040.000</span></td></tr>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Học sinh C</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Học kì 1</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">111 ngày</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">414.225.000</span></td></tr>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Học sinh B</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Học phí cả năm</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">83 ngày</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">547.040.000</span></td></tr>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Học sinh D</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Học kì 1</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">17 ngày</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">394.500.000</span></td></tr>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Học sinh E</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Học kì 1</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">17 ngày</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">394.500.000</span></td></tr>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Học sinh A</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Học phí cả năm</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">1 ngày</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">789.000.000</span></td></tr>
+                    
+                  </tbody>
+                </table>
+              </div>
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S03_Overdue</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(254, 241, 217); color: rgb(122, 67, 0);"><span class="sc-interp">Sửa / thêm component</span></span>
+            <span><span class="sc-interp">ReportList FI v1.0 – Staff #3</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">104 HS · 168 Payment · 13,89 tỷ</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R21" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R21</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Horizontal Bar Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Partially Paid Payments</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Payment thanh toán một phần (triệu VND)</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+              <div style="display: flex; gap: 14px; font-size: 12px; margin-bottom: 4px;">
+                <span style="display: flex; gap: 6px; align-items: center;"><span style="width: 10px; height: 10px; border-radius: 2px; background: rgb(1, 118, 211);"></span><span class="sc-interp">Đã thu</span></span>
+                <span style="display: flex; gap: 6px; align-items: center;"><span style="width: 10px; height: 10px; border-radius: 2px; background: rgb(212, 107, 8);"></span><span class="sc-interp">Còn nợ</span></span>
+              </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(80px, 30%) minmax(0px, 1fr); gap: 4px 8px; align-items: center; margin: 6px 0px;">
+                  <span style="font-size: 12px; overflow-wrap: anywhere;"><span class="sc-interp">USVHY</span></span>
+                  <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0px;">
+                    <div style="display: flex; align-items: center; gap: 6px;"><div style="height: 11px; width: 78%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div><span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">621</span></span></div>
+                    <div style="display: flex; align-items: center; gap: 6px;"><div style="height: 11px; width: 25.1%; min-width: 2px; background: rgb(212, 107, 8); border-radius: 0px 4px 4px 0px;"></div><span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">200</span></span></div>
+                  </div>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(80px, 30%) minmax(0px, 1fr); gap: 4px 8px; align-items: center; margin: 6px 0px;">
+                  <span style="font-size: 12px; overflow-wrap: anywhere;"><span class="sc-interp">(Chưa có campus)</span></span>
+                  <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0px;">
+                    <div style="display: flex; align-items: center; gap: 6px;"><div style="height: 11px; width: 27.6%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div><span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">220</span></span></div>
+                    <div style="display: flex; align-items: center; gap: 6px;"><div style="height: 11px; width: 50.2%; min-width: 2px; background: rgb(212, 107, 8); border-radius: 0px 4px 4px 0px;"></div><span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">400</span></span></div>
+                  </div>
+                </div>
+              
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S04_Partial_Paid</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">ReportList FI v1.0 – Staff #4</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">6 HS · 8 Payment</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R22" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R22</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Lightning Table</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Parent–Child Payment Mismatch</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Payment cha – con không cân</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+              <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; font-size: 12px;">
+                  <thead><tr><th style="background: rgb(250, 250, 249); text-align: left; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Payment cha</span></th><th style="background: rgb(250, 250, 249); text-align: right; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Tổng con</span></th><th style="background: rgb(250, 250, 249); text-align: right; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Chênh lệch</span></th></tr></thead>
+                  <tbody>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Không có Payment lệch</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">–</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">0</span></td></tr>
+                    
+                  </tbody>
+                </table>
+              </div>
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S05_Split_Imbalance</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">ReportList FI v1.0 – Staff #5</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">0 Payment lệch</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R23" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R23</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Lightning Table</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Unidentified Bank Transactions</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Giao dịch chưa xác định học sinh</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+              <div style="border: 1px dashed rgb(176, 173, 171); border-radius: 4px; padding: 28px 16px; text-align: center; color: rgb(68, 68, 68); background: rgb(250, 250, 249);">
+                <div aria-hidden="true" style="font-size: 26px; color: rgb(140, 138, 136);">–</div>
+                <div style="font-size: 13px;"><span class="sc-interp">Cần lưu giao dịch ngân hàng chưa khớp thành bản ghi</span></div>
+              </div>
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Chưa có report</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(253, 221, 227); color: rgb(142, 3, 15);"><span class="sc-interp">Chưa build được</span></span>
+            <span><span class="sc-interp">ReportList FI v1.0 – Staff #6</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">Chưa có dữ liệu</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R24" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R24</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Donut Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Unmatched Reconciliation Items</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Giao dịch đối soát không khớp (VND)</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+              <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: center;">
+                <svg width="150" height="150" viewBox="0 0 120 120" role="img" aria-label="Unmatched Reconciliation Items">
+                  <g transform="rotate(-90 60 60)">
+                    
+                      <circle cx="60" cy="60" r="42" fill="none" stroke="#0176D3" stroke-width="18" stroke-dasharray="234.32 263.89" stroke-dashoffset="0.00"><title>Thu thiếu: 600 tr (89,6%)</title></circle>
+                    
+                      <circle cx="60" cy="60" r="42" fill="none" stroke="#D46B08" stroke-width="18" stroke-dasharray="25.57 263.89" stroke-dashoffset="-236.32"><title>Thu thừa: 70 tr (10,4%)</title></circle>
+                    
+                  </g>
+                  <text x="60" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#181818">15</text>
+                  <text x="60" y="73" text-anchor="middle" font-size="9" fill="#5C5C5C">Payment</text>
+                </svg>
+                <div style="display: flex; flex-direction: column; gap: 5px; font-size: 12px; min-width: 0px;">
+                  
+                    <div style="display: flex; gap: 6px; align-items: center;"><span style="width: 10px; height: 10px; border-radius: 2px; flex: 0 0 auto; background: rgb(1, 118, 211);"></span><span><span class="sc-interp">Thu thiếu</span>: <b><span class="sc-interp">600 tr</span></b> (<span class="sc-interp">89,6%</span>)</span></div>
+                  
+                    <div style="display: flex; gap: 6px; align-items: center;"><span style="width: 10px; height: 10px; border-radius: 2px; flex: 0 0 auto; background: rgb(212, 107, 8);"></span><span><span class="sc-interp">Thu thừa</span>: <b><span class="sc-interp">70 tr</span></b> (<span class="sc-interp">10,4%</span>)</span></div>
+                  
+                </div>
+              </div>
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S07_Reconcile_Mismatch</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">ReportList FI v1.0 – Staff #7</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">12 HS · 15 Payment</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R25" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R25</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Lightning Table</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Payments to Remind Today</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Payment cần nhắc phí hôm nay</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+              <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; font-size: 12px;">
+                  <thead><tr><th style="background: rgb(250, 250, 249); text-align: left; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Mốc nhắc</span></th><th style="background: rgb(250, 250, 249); text-align: right; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Payment</span></th><th style="background: rgb(250, 250, 249); text-align: right; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Còn phải thu</span></th></tr></thead>
+                  <tbody>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Còn 1 ngày</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">5</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">1.339.480.000</span></td></tr>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Còn 3 ngày</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">0</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">0</span></td></tr>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Còn 5 ngày</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">0</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">0</span></td></tr>
+                    
+                  </tbody>
+                </table>
+              </div>
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S08_Reminder_Today</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">ReportList FI v1.0 – Staff #8</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">5 HS · 5 Payment</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R26" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R26</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Lightning Table</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Deductions Pending Approval</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Giảm trừ chờ duyệt</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+              <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; font-size: 12px;">
+                  <thead><tr><th style="background: rgb(250, 250, 249); text-align: left; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Loại</span></th><th style="background: rgb(250, 250, 249); text-align: right; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Số tiền</span></th><th style="background: rgb(250, 250, 249); text-align: left; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Người duyệt</span></th><th style="background: rgb(250, 250, 249); text-align: right; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Số ngày chờ</span></th></tr></thead>
+                  <tbody>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Không có hồ sơ chờ duyệt</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">–</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">–</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">–</span></td></tr>
+                    
+                  </tbody>
+                </table>
+              </div>
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S09_Deduction_Pending</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">ReportList FI v1.0 – Staff #9</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">0 hồ sơ</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R27" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R27</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Horizontal Bar Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Refunds Pending Approval</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Hoàn phí chờ duyệt (số Case)</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Refund Fee</span></span>
+                  <div><div style="height: 16px; width: 100%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">13</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Withdraw - Refund</span></span>
+                  <div><div style="height: 16px; width: 38.5%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">5</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Attendance Refund</span></span>
+                  <div><div style="height: 16px; width: 7.7%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">1</span></span>
+                </div>
+              
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S10_Refund_Pending</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">ReportList FI v1.0 – Staff #10</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">19 Case · 1,19 tỷ · lâu nhất 49 ngày</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R28" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R28</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Lightning Table</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Approved Refunds Not Yet Paid</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Hoàn phí đã duyệt nhưng chưa chi</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+              <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; font-size: 12px;">
+                  <thead><tr><th style="background: rgb(250, 250, 249); text-align: left; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Phụ trách</span></th><th style="background: rgb(250, 250, 249); text-align: right; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Case</span></th><th style="background: rgb(250, 250, 249); text-align: right; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Số tiền</span></th></tr></thead>
+                  <tbody>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">NV 2</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">5</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">600.878.000</span></td></tr>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">NV 7</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">1</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">18.000.000</span></td></tr>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">NV 8</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">1</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">16.038.000</span></td></tr>
+                    
+                  </tbody>
+                </table>
+              </div>
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S11_Refund_Approved_Unpaid</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">ReportList FI v1.0 – Staff #11</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">7 Case · 634,9 tr</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R29" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R29</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Horizontal Bar Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Unapplied Deposits</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Deposit chưa cấn trừ (VND)</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Guarantee Amount</span></span>
+                  <div><div style="height: 16px; width: 100%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">1,27 tỷ</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Security Deposit</span></span>
+                  <div><div style="height: 16px; width: 37.1%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">471 tr</span></span>
+                </div>
+              
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S12_Deposit_Unapplied</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">ReportList FI v1.0 – Staff #12</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">33 HS · 45 Payment</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R30" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R30</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Stacked Horizontal Bar Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Deferrals to Process</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Hồ sơ bảo lưu cần xử lý (VND)</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Chờ duyệt từ 6 ngày</span></span>
+                  <div><div style="height: 16px; width: 100%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">606,6 tr</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Sắp hết hạn trong 30 ngày</span></span>
+                  <div><div style="height: 16px; width: 19.1%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">115,6 tr</span></span>
+                </div>
+              
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S13_Deferring_Action</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">ReportList FI v1.0 – Staff #13</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">8 HS · 10 hồ sơ</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R31" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R31</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Lightning Table</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Paid Payments Without Invoice</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Đã thu nhưng chưa có hóa đơn</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+              <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; font-size: 12px;">
+                  <thead><tr><th style="background: rgb(250, 250, 249); text-align: left; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Loại phí</span></th><th style="background: rgb(250, 250, 249); text-align: right; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Payment</span></th><th style="background: rgb(250, 250, 249); text-align: right; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Số tiền</span></th></tr></thead>
+                  <tbody>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Tuition Fees</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">41</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">19,57 tỷ</span></td></tr>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Deposit</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">69</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">7,46 tỷ</span></td></tr>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Registration Fee</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">56</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">1,68 tỷ</span></td></tr>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Other Fees</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">170</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">1,29 tỷ</span></td></tr>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Application Fee</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">66</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">640 tr</span></td></tr>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Assessment Test Fee</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">46</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">161 tr</span></td></tr>
+                    
+                  </tbody>
+                </table>
+              </div>
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S14_Paid_No_Invoice</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">ReportList FI v1.0 – Staff #14</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">146 HS · 450 Payment · 30,84 tỷ</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R32" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R32</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Donut Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Failed or Pending Sync Transactions</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Đồng bộ MISA lỗi hoặc chờ chạy lại</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+              <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: center;">
+                <svg width="150" height="150" viewBox="0 0 120 120" role="img" aria-label="Failed or Pending Sync Transactions">
+                  <g transform="rotate(-90 60 60)">
+                    
+                      <circle cx="60" cy="60" r="42" fill="none" stroke="#0176D3" stroke-width="18" stroke-dasharray="157.05 263.89" stroke-dashoffset="0.00"><title>Queueable.execute: 581 (60,3%)</title></circle>
+                    
+                      <circle cx="60" cy="60" r="42" fill="none" stroke="#D46B08" stroke-width="18" stroke-dasharray="71.91 263.89" stroke-dashoffset="-159.05"><title>Service.publish: 270 (28,0%)</title></circle>
+                    
+                      <circle cx="60" cy="60" r="42" fill="none" stroke="#9050E9" stroke-width="18" stroke-dasharray="22.09 263.89" stroke-dashoffset="-232.96"><title>RetrySweeper: 88 (9,1%)</title></circle>
+                    
+                      <circle cx="60" cy="60" r="42" fill="none" stroke="#2BB5AA" stroke-width="18" stroke-dasharray="1.83 263.89" stroke-dashoffset="-257.05"><title>TokenRefresh: 14 (1,5%)</title></circle>
+                    
+                      <circle cx="60" cy="60" r="42" fill="none" stroke="#B0306F" stroke-width="18" stroke-dasharray="1.01 263.89" stroke-dashoffset="-260.88"><title>Khác: 11 (1,1%)</title></circle>
+                    
+                  </g>
+                  <text x="60" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#181818">964</text>
+                  <text x="60" y="73" text-anchor="middle" font-size="9" fill="#5C5C5C">lỗi</text>
+                </svg>
+                <div style="display: flex; flex-direction: column; gap: 5px; font-size: 12px; min-width: 0px;">
+                  
+                    <div style="display: flex; gap: 6px; align-items: center;"><span style="width: 10px; height: 10px; border-radius: 2px; flex: 0 0 auto; background: rgb(1, 118, 211);"></span><span><span class="sc-interp">Queueable.execute</span>: <b><span class="sc-interp">581</span></b> (<span class="sc-interp">60,3%</span>)</span></div>
+                  
+                    <div style="display: flex; gap: 6px; align-items: center;"><span style="width: 10px; height: 10px; border-radius: 2px; flex: 0 0 auto; background: rgb(212, 107, 8);"></span><span><span class="sc-interp">Service.publish</span>: <b><span class="sc-interp">270</span></b> (<span class="sc-interp">28,0%</span>)</span></div>
+                  
+                    <div style="display: flex; gap: 6px; align-items: center;"><span style="width: 10px; height: 10px; border-radius: 2px; flex: 0 0 auto; background: rgb(144, 80, 233);"></span><span><span class="sc-interp">RetrySweeper</span>: <b><span class="sc-interp">88</span></b> (<span class="sc-interp">9,1%</span>)</span></div>
+                  
+                    <div style="display: flex; gap: 6px; align-items: center;"><span style="width: 10px; height: 10px; border-radius: 2px; flex: 0 0 auto; background: rgb(43, 181, 170);"></span><span><span class="sc-interp">TokenRefresh</span>: <b><span class="sc-interp">14</span></b> (<span class="sc-interp">1,5%</span>)</span></div>
+                  
+                    <div style="display: flex; gap: 6px; align-items: center;"><span style="width: 10px; height: 10px; border-radius: 2px; flex: 0 0 auto; background: rgb(176, 48, 111);"></span><span><span class="sc-interp">Khác</span>: <b><span class="sc-interp">11</span></b> (<span class="sc-interp">1,1%</span>)</span></div>
+                  
+                </div>
+              </div>
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S15_Sync_Error</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">ReportList FI v1.0 – Staff #15</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">964 dòng log</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R33" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R33</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Horizontal Bar Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Pending Payments by Fee Type</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Payment chờ thu theo loại phí (tỷ VND)</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Tuition Fee</span></span>
+                  <div><div style="height: 16px; width: 100%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">135,83</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Guarantee Amount</span></span>
+                  <div><div style="height: 16px; width: 1.6%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">2,12</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Other Fee</span></span>
+                  <div><div style="height: 16px; width: 1.3%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">1,73</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Registration Fee</span></span>
+                  <div><div style="height: 16px; width: 0.6%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">0,80</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Application Fee</span></span>
+                  <div><div style="height: 16px; width: 0.1%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">0,14</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Assessment Test Fee</span></span>
+                  <div><div style="height: 16px; width: 0%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">0,01</span></span>
+                </div>
+              
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S16_Pending_By_Fee_Type</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Đề xuất thêm (liên quan tiền)</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">432 Payment · 140,62 tỷ</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R34" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R34</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Lightning Table</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Payment Receipt Log – Today</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Nhật ký thu tiền hôm nay</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+              <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; font-size: 12px;">
+                  <thead><tr><th style="background: rgb(250, 250, 249); text-align: left; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Loại phí</span></th><th style="background: rgb(250, 250, 249); text-align: right; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Payment</span></th><th style="background: rgb(250, 250, 249); text-align: right; font-weight: 600; color: rgb(68, 68, 68); padding: 6px 8px; border-bottom: 1px solid rgb(221, 219, 218); white-space: nowrap;"><span class="sc-interp">Số tiền</span></th></tr></thead>
+                  <tbody>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Deposit</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">6</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">1.016.082.500</span></td></tr>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Tuition Fees</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">1</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">428.032.500</span></td></tr>
+                    
+                      <tr><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: left; font-variant-numeric: tabular-nums;"><span class="sc-interp">Other Fees</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">1</span></td><td style="padding: 6px 8px; border-bottom: 1px solid rgb(240, 240, 240); text-align: right; font-variant-numeric: tabular-nums;"><span class="sc-interp">28.050.000</span></td></tr>
+                    
+                  </tbody>
+                </table>
+              </div>
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S19_Payment_Receipt_Log</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(227, 243, 232); color: rgb(30, 94, 50);"><span class="sc-interp">Có sẵn QA</span></span>
+            <span><span class="sc-interp">Đề xuất thêm (liên quan tiền)</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">2 HS · 8 Payment</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R35" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R35</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Horizontal Bar Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">MISA Invoice Errors by Code</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Lỗi phát hành hóa đơn MISA theo mã lỗi</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">NO_FEE_LINES</span></span>
+                  <div><div style="height: 16px; width: 100%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">221</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">InvalidInvoiceDate</span></span>
+                  <div><div style="height: 16px; width: 8.6%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">19</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">UNKNOWN_MISA_CODE</span></span>
+                  <div><div style="height: 16px; width: 2.3%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">5</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">InvoiceDuplicated</span></span>
+                  <div><div style="height: 16px; width: 0.9%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">2</span></span>
+                </div>
+              
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S18_Misa_Invoice_Errors</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(254, 241, 217); color: rgb(122, 67, 0);"><span class="sc-interp">Sửa / thêm component</span></span>
+            <span><span class="sc-interp">Đề xuất thêm (liên quan tiền)</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">247 Payment</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R36" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R36</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Horizontal Bar Chart</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">Collected This Month by Payment Channel</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Tiền thu tháng này theo kênh (tỷ VND)</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">VCB</span></span>
+                  <div><div style="height: 16px; width: 100%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">3,87</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">(Chưa ghi kênh)</span></span>
+                  <div><div style="height: 16px; width: 88.6%; min-width: 2px; background: rgb(168, 166, 164); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">3,43</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Shinhan (VietQR)</span></span>
+                  <div><div style="height: 16px; width: 17.8%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">0,69</span></span>
+                </div>
+              
+                <div style="display: grid; grid-template-columns: minmax(90px, 36%) minmax(0px, 1fr) auto; gap: 8px; align-items: center; margin: 5px 0px;">
+                  <span style="overflow-wrap: anywhere; font-size: 12px;"><span class="sc-interp">Guarantee Offset</span></span>
+                  <div><div style="height: 16px; width: 0.8%; min-width: 2px; background: rgb(1, 118, 211); border-radius: 0px 4px 4px 0px;"></div></div>
+                  <span style="font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">0,03</span></span>
+                </div>
+              
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S23_Collected_By_Channel (mới)</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(229, 241, 252); color: rgb(11, 74, 138);"><span class="sc-interp">Report mới</span></span>
+            <span><span class="sc-interp">Đề xuất thêm (liên quan tiền)</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">269 Payment · 8,01 tỷ</span></span>
+          </div>
+        </section>
+      
+        <section id="FI-R37" style="background: rgb(255, 255, 255); border: 1px solid rgb(221, 219, 218); border-radius: 4px; display: flex; flex-direction: column; min-width: 0px;">
+          <div style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px 0px; font-size: 11px;">
+            <span style="font-weight: 700; color: rgb(11, 92, 171); background: rgb(229, 241, 252); border-radius: 3px; padding: 1px 6px;"><span class="sc-interp">FI.R37</span></span>
+            <span style="color: rgb(92, 92, 92); text-align: right;"><span class="sc-interp">Vertical Bar Chart (Column)</span></span>
+          </div>
+          <h3 style="margin: 0px; padding: 6px 12px 0px; font-size: 14px; font-weight: 700;"><span class="sc-interp">0% Instalment – Pending Reconciliation</span></h3>
+          <div style="padding: 0px 12px; font-size: 12px; color: rgb(92, 92, 92);"><span class="sc-interp">Trả góp 0%: kỳ đối soát còn chờ (triệu VND)</span></div>
+          <div style="padding: 10px 12px 12px; min-height: 214px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0px;">
+
+            
+
+            
+
+            
+
+            
+              <div style="display: flex; align-items: flex-end; gap: 8px; height: 170px; border-bottom: 1px solid rgb(176, 173, 171); padding: 0px 4px;">
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">205</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 65px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">365</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 116px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">441</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 140px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">384</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 122px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">441</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 140px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+                  <div style="flex: 1 1 0px; min-width: 0px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px;">
+                    <span style="font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap;"><span class="sc-interp">441</span></span>
+                    <div style="width: 64%; max-width: 48px; height: 140px; background: rgb(1, 118, 211); border-radius: 4px 4px 0px 0px;"></div>
+                  </div>
+                
+              </div>
+              <div style="display: flex; gap: 8px; padding: 4px 4px 0px;">
+                <span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">07/26</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">08/26</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">09/26</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">10/26</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">11/26</span></span><span style="flex: 1 1 0px; min-width: 0px; text-align: center; font-size: 11px; color: rgb(68, 68, 68); overflow-wrap: anywhere;"><span class="sc-interp">12/26</span></span>
+              </div>
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+
+          </div>
+          <span style="padding: 6px 12px; border-top: 1px solid rgb(240, 240, 240); font-size: 12px; color: rgb(11, 92, 171); overflow-wrap: anywhere;">Xem báo cáo (<span class="sc-interp">Finance/FIN_S24_Instalment_Pending (mới)</span>)</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 10px; border-top: 1px dashed rgb(176, 173, 171); background: rgb(251, 250, 249); font-size: 11px; color: rgb(68, 68, 68);">
+            <span style="border-radius: 10px; padding: 1px 8px; font-weight: 600; white-space: nowrap; background: rgb(229, 241, 252); color: rgb(11, 74, 138);"><span class="sc-interp">Report mới</span></span>
+            <span><span class="sc-interp">Đề xuất thêm (liên quan tiền)</span></span>
+            <span style="color: rgb(92, 92, 92);">QA: <span class="sc-interp">36 kỳ · 2,28 tỷ</span></span>
+          </div>
+        </section>
+      
+    </div>
+  </div></div></div></div></div>
+
+
+
+</body></html>
